@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-11T18:20:00+09:00",
+ "categories": [
+  {
+   "key": "top",
+   "label": "主要",
+   "icon": "🗞️"
+  },
+  {
+   "key": "ai",
+   "label": "AI",
+   "icon": "🤖"
+  },
+  {
+   "key": "auto",
+   "label": "クルマ・バイク",
+   "icon": "🚗"
+  },
+  {
+   "key": "policy",
+   "label": "金融政策・予算",
+   "icon": "🏦"
+  },
+  {
+   "key": "matome",
+   "label": "まとめ・ネタ",
+   "icon": "💬"
+  },
+  {
+   "key": "crypto",
+   "label": "暗号資産",
+   "icon": "🪙"
+  },
+  {
+   "key": "semiconductor",
+   "label": "半導体",
+   "icon": "💾"
+  },
+  {
+   "key": "defense",
+   "label": "防衛",
+   "icon": "🛡️"
+  },
+  {
+   "key": "nuclear",
+   "label": "原子力",
+   "icon": "☢️"
+  }
+ ],
+ "count": 0,
+ "items": []
+}
