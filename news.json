@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T14:36:50+09:00",
+ "generatedAt": "2026-12-17T14:44:14+09:00",
  "categories": [
   {
    "key": "top",
@@ -13,19 +13,9 @@
    "icon": "🤖"
   },
   {
-   "key": "auto",
-   "label": "クルマ・バイク",
-   "icon": "🚗"
-  },
-  {
    "key": "policy",
    "label": "金融政策・予算",
    "icon": "🏦"
-  },
-  {
-   "key": "matome",
-   "label": "まとめ・ネタ",
-   "icon": "💬"
   },
   {
    "key": "crypto",
@@ -48,17 +38,8 @@
    "icon": "☢️"
   }
  ],
- "count": 41,
+ "count": 32,
  "items": [
-  {
-   "title": "日産、東京オートサロン2027に新型スカイラインなど7モデル出展",
-   "url": "https://response.jp/article/2026/12/17/420355.html",
-   "source": "レスポンス",
-   "category": "auto",
-   "publishedAt": "2026-12-17T14:05:00+09:00",
-   "id": "f:55a79a8b130345ee",
-   "collectedAt": "2026-12-17T14:36:50+09:00"
-  },
   {
    "title": "日銀会合きょうから、1.50%への利上げ予想が大勢",
    "url": "https://www.oanda.jp/lab-education/market_news/20261217_boj_dec_preview/",
@@ -75,42 +56,6 @@
    "category": "defense",
    "publishedAt": "2026-12-17T12:02:00+09:00",
    "id": "f:9012aef9b0a98901",
-   "collectedAt": "2026-12-17T14:36:50+09:00"
-  },
-  {
-   "title": "VW、GTI誕生50周年の日本特別限定車を公開へ",
-   "url": "https://response.jp/article/2026/12/17/420350.html",
-   "source": "レスポンス",
-   "category": "auto",
-   "publishedAt": "2026-12-17T12:00:00+09:00",
-   "id": "f:58d0f8f33ce29d92",
-   "collectedAt": "2026-12-17T14:36:50+09:00"
-  },
-  {
-   "title": "ホンダ・ヴェゼルに新グレード「TRAILSPORT」",
-   "url": "https://response.jp/article/2026/12/17/420352.html",
-   "source": "レスポンス",
-   "category": "auto",
-   "publishedAt": "2026-12-17T12:00:00+09:00",
-   "id": "f:74ca8576868a401c",
-   "collectedAt": "2026-12-17T14:36:50+09:00"
-  },
-  {
-   "title": "トヨタ・ヤリス次期型は1.5L直4ハイブリッドか",
-   "url": "https://response.jp/article/2026/12/17/420346.html",
-   "source": "レスポンス",
-   "category": "auto",
-   "publishedAt": "2026-12-17T12:00:00+09:00",
-   "id": "f:57bf06cd21b70f27",
-   "collectedAt": "2026-12-17T14:36:50+09:00"
-  },
-  {
-   "title": "日産のモビリティショーのブースが日本サインデザイン賞で銀賞",
-   "url": "https://response.jp/article/2026/12/17/420330.html",
-   "source": "レスポンス",
-   "category": "auto",
-   "publishedAt": "2026-12-17T12:00:00+09:00",
-   "id": "f:764b764a09493051",
    "collectedAt": "2026-12-17T14:36:50+09:00"
   },
   {
@@ -303,48 +248,12 @@
    "collectedAt": "2026-12-17T14:36:50+09:00"
   },
   {
-   "title": "オリックスが一般職の採用停止、AIで減る仕事に不安の声",
-   "url": "https://hamusoku.com/archives/11067214.html",
-   "source": "ハムスター速報",
-   "category": "matome",
-   "publishedAt": "2026-12-16T18:44:00+09:00",
-   "id": "f:ac10fec4d0a4e1be",
-   "collectedAt": "2026-12-17T14:36:50+09:00"
-  },
-  {
-   "title": "消費税減税に反対した玉木氏、ネットで批判集まる",
-   "url": "https://hamusoku.com/archives/11067127.html",
-   "source": "ハムスター速報",
-   "category": "matome",
-   "publishedAt": "2026-12-16T17:10:00+09:00",
-   "id": "f:3f99c9a319685f7b",
-   "collectedAt": "2026-12-17T14:36:50+09:00"
-  },
-  {
    "title": "AIガバナンスを整備している企業は4割止まり（Gartner調査）",
    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
    "source": "ITmedia",
    "category": "ai",
    "publishedAt": "2026-12-16T16:00:00+09:00",
    "id": "f:3d7cd1a4ebd6bc47",
-   "collectedAt": "2026-12-17T14:36:50+09:00"
-  },
-  {
-   "title": "大学で工学部を選ぶべき理由を淡々と書くスレ",
-   "url": "https://hamusoku.com/archives/11064624.html",
-   "source": "ハムスター速報",
-   "category": "matome",
-   "publishedAt": "2026-12-16T15:20:00+09:00",
-   "id": "f:45c04d35073826f5",
-   "collectedAt": "2026-12-17T14:36:50+09:00"
-  },
-  {
-   "title": "3COINSのボードゲーム模倣問題、ほかのブランドでも発覚",
-   "url": "https://hamusoku.com/archives/11067102.html",
-   "source": "ハムスター速報",
-   "category": "matome",
-   "publishedAt": "2026-12-16T13:56:00+09:00",
-   "id": "f:68f9c37be7e11578",
    "collectedAt": "2026-12-17T14:36:50+09:00"
   },
   {
