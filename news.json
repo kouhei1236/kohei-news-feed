@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-17T14:44:14+09:00",
+ "generatedAt": "2026-12-17T14:49:47+09:00",
  "categories": [
   {
    "key": "top",
@@ -38,8 +38,44 @@
    "icon": "☢️"
   }
  ],
- "count": 32,
+ "count": 52,
  "items": [
+  {
+   "title": "韓国最高裁長官の弾劾議案可決が波紋",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92878",
+   "source": "NHK",
+   "category": "top",
+   "publishedAt": "2026-12-17T14:43:00+09:00",
+   "id": "f:6d00410009c0c22c",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
+  },
+  {
+   "title": "ドコモ、11月の3度の通信障害を陳謝",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93022",
+   "source": "NHK",
+   "category": "top",
+   "publishedAt": "2026-12-17T14:27:00+09:00",
+   "id": "f:3ecf910799fab8ae",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
+  },
+  {
+   "title": "小泉防衛相「責任逃れることない」、隊員逮捕受け",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92824",
+   "source": "NHK",
+   "category": "defense",
+   "publishedAt": "2026-12-17T14:20:00+09:00",
+   "id": "f:ab71fef39d422539",
+   "collectedAt": "2026-12-17T14:36:50+09:00"
+  },
+  {
+   "title": "米上院、中国車の販売禁止法案を可決",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de93012",
+   "source": "NHK",
+   "category": "top",
+   "publishedAt": "2026-12-17T14:09:00+09:00",
+   "id": "f:72e6d8bfab1fb283",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
+  },
   {
    "title": "日銀会合きょうから、1.50%への利上げ予想が大勢",
    "url": "https://www.oanda.jp/lab-education/market_news/20261217_boj_dec_preview/",
@@ -50,22 +86,31 @@
    "collectedAt": "2026-12-17T14:36:50+09:00"
   },
   {
-   "title": "陸自隊員の“私的訓練”死亡事件、傷害容疑で5人逮捕",
+   "title": "法人事業税の地方再配分を引き上げ、首相と都知事が合意",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92770",
+   "source": "NHK",
+   "category": "top",
+   "publishedAt": "2026-12-17T13:10:00+09:00",
+   "id": "f:9dc866e4b37e9f7c",
+   "collectedAt": "2026-12-17T14:36:50+09:00"
+  },
+  {
+   "title": "陸自隊員の私的訓練死亡事件、傷害容疑で5人逮捕",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de92764",
    "source": "NHK",
    "category": "defense",
-   "publishedAt": "2026-12-17T12:02:00+09:00",
+   "publishedAt": "2026-12-17T13:01:00+09:00",
    "id": "f:9012aef9b0a98901",
    "collectedAt": "2026-12-17T14:36:50+09:00"
   },
   {
-   "title": "ソニー独自のLOFICセンサー技術、世界最小画素で広いダイナミックレンジ",
-   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/17/news016.html",
-   "source": "EE Times Japan",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-17T12:00:00+09:00",
-   "id": "f:27523c15c9a21d58",
-   "collectedAt": "2026-12-17T14:36:50+09:00"
+   "title": "BTC、中銀会合を前に4万5000ドル下で横ばい",
+   "url": "https://jp.investing.com/news/cryptocurrency-news/article-1792570",
+   "source": "Investing.com",
+   "category": "crypto",
+   "publishedAt": "2026-12-17T12:46:00+09:00",
+   "id": "f:b91c52985184ba18",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
   },
   {
    "title": "江戸川区のタワマンでゴンドラ落下、3人意識不明か",
@@ -86,7 +131,7 @@
    "collectedAt": "2026-12-17T14:36:50+09:00"
   },
   {
-   "title": "安保3文書改定、自民と維新の作業チームが合意しあす閣議決定へ",
+   "title": "安保3文書改定で自民・維新が合意、あす閣議決定へ",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de92761",
    "source": "NHK",
    "category": "defense",
@@ -122,13 +167,13 @@
    "collectedAt": "2026-12-17T14:36:50+09:00"
   },
   {
-   "title": "小泉防衛相「最大の危機感」、隊員ら逮捕で",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92824",
-   "source": "NHK",
-   "category": "defense",
-   "publishedAt": "2026-12-17T11:28:00+09:00",
-   "id": "f:ab71fef39d422539",
-   "collectedAt": "2026-12-17T14:36:50+09:00"
+   "title": "BTC、一時4万2500ドル台の安値から4万5000ドル前後へ反発",
+   "url": "https://coinotaku.com/news/articles/258603",
+   "source": "コインオタク",
+   "category": "crypto",
+   "publishedAt": "2026-12-17T11:11:00+09:00",
+   "id": "f:38d7c7683878e888",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
   },
   {
    "title": "Polymarket、NYC市議会から召喚状の警告",
@@ -146,15 +191,6 @@
    "category": "top",
    "publishedAt": "2026-12-17T10:30:00+09:00",
    "id": "f:320f44d71641c6e2",
-   "collectedAt": "2026-12-17T14:36:50+09:00"
-  },
-  {
-   "title": "高市首相と小池知事が会談、税収格差是正を協議か",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92770",
-   "source": "NHK",
-   "category": "policy",
-   "publishedAt": "2026-12-17T10:28:00+09:00",
-   "id": "f:9dc866e4b37e9f7c",
    "collectedAt": "2026-12-17T14:36:50+09:00"
   },
   {
@@ -221,7 +257,7 @@
    "collectedAt": "2026-12-17T14:36:50+09:00"
   },
   {
-   "title": "Google、サイバー防御特化の「Gemini Titanium」発表",
+   "title": "Google、サイバー防御特化のGemini Titaniumを発表",
    "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
    "source": "ITmedia",
    "category": "ai",
@@ -239,6 +275,24 @@
    "collectedAt": "2026-12-17T14:36:50+09:00"
   },
   {
+   "title": "ソニー独自のLOFICセンサー、世界最小画素でDR109dB",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/17/news016.html",
+   "source": "EE Times Japan",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-17T06:00:00+09:00",
+   "id": "f:27523c15c9a21d58",
+   "collectedAt": "2026-12-17T14:36:50+09:00"
+  },
+  {
+   "title": "ルネサス、シャープ亀山第2工場を850億円で取得",
+   "url": "https://newswitch.jp/p/51103",
+   "source": "ニュースイッチ",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-17T06:00:00+09:00",
+   "id": "f:c39ab1349edd2d66",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
+  },
+  {
    "title": "浜岡原発の不正、株主が元取締役への3100億円超の訴えを請求",
    "url": "https://news.web.nhk/newsweb/na/nd-20261217de92744",
    "source": "NHK",
@@ -246,6 +300,87 @@
    "publishedAt": "2026-12-17T05:22:00+09:00",
    "id": "f:b7c3d4e9d95a0b11",
    "collectedAt": "2026-12-17T14:36:50+09:00"
+  },
+  {
+   "title": "高市首相、G20から帰国",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261217de92762",
+   "source": "NHK",
+   "category": "top",
+   "publishedAt": "2026-12-17T04:35:00+09:00",
+   "id": "f:9c1378221b846662",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
+  },
+  {
+   "title": "日銀が決定会合、利上げを最終判断へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92721",
+   "source": "NHK",
+   "category": "policy",
+   "publishedAt": "2026-12-17T04:09:00+09:00",
+   "id": "f:449f562426edf758",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
+  },
+  {
+   "title": "Google、全二重の音声対話モデルGemini Live Duplex 1を公開",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "source": "Google公式ブログ",
+   "category": "ai",
+   "publishedAt": "2026-12-17T03:00:00+09:00",
+   "id": "f:05865f2fd7b53585",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
+  },
+  {
+   "title": "Perplexity、リサーチ用モデルHydra 1 FlashをMITライセンスで公開",
+   "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+   "source": "Hugging Face",
+   "category": "ai",
+   "publishedAt": "2026-12-17T03:00:00+09:00",
+   "id": "f:319cd0e12fdc1e46",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
+  },
+  {
+   "title": "Meta、画像・動画生成のMuse Image 2/Video 2をAPI提供",
+   "url": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2",
+   "source": "Meta公式ブログ",
+   "category": "ai",
+   "publishedAt": "2026-12-17T03:00:00+09:00",
+   "id": "f:0d47a48bf916f3d2",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
+  },
+  {
+   "title": "LangChain、エージェントの実行記録を評価するraven-1を公開",
+   "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+   "source": "LangChain公式ブログ",
+   "category": "ai",
+   "publishedAt": "2026-12-17T03:00:00+09:00",
+   "id": "f:957e77e47ee5b659",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
+  },
+  {
+   "title": "Anthropic、Claude PlatformのOpenTelemetry対応を正式提供",
+   "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available",
+   "source": "Anthropic公式",
+   "category": "ai",
+   "publishedAt": "2026-12-17T03:00:00+09:00",
+   "id": "f:77db4f0d7a7427be",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
+  },
+  {
+   "title": "浜岡不正で株主が元取締役に3160億円の賠償請求を要求",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92723",
+   "source": "NHK",
+   "category": "nuclear",
+   "publishedAt": "2026-12-16T21:57:00+09:00",
+   "id": "f:a79f7ffaa6101400",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
+  },
+  {
+   "title": "来年度予算案、科研費は過去最高の約3900億円で調整",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261216de92713",
+   "source": "NHK",
+   "category": "policy",
+   "publishedAt": "2026-12-16T20:51:00+09:00",
+   "id": "f:17335e63e56042f9",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
   },
   {
    "title": "AIガバナンスを整備している企業は4割止まり（Gartner調査）",
@@ -257,7 +392,25 @@
    "collectedAt": "2026-12-17T14:36:50+09:00"
   },
   {
-   "title": "規制委、浜岡原発の審査を当面行わない方針",
+   "title": "植田総裁、戦後最多7回目の利上げへ",
+   "url": "https://www.nippon.com/ja/articles/-/59053",
+   "source": "nippon.com（時事）",
+   "category": "policy",
+   "publishedAt": "2026-12-16T15:36:00+09:00",
+   "id": "f:609d90eb1d46f09b",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
+  },
+  {
+   "title": "オキサイド、ソニー半導体発の新興と超小型レーザーで連携",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news101.html",
+   "source": "EE Times Japan",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-16T15:00:00+09:00",
+   "id": "f:ab6078b5c9028d2c",
+   "collectedAt": "2026-12-17T14:36:50+09:00"
+  },
+  {
+   "title": "浜岡原発の不正、規制委は当面審査しない方針",
    "url": "https://news.web.nhk/newsweb/na/nd-20261216de92327",
    "source": "NHK",
    "category": "nuclear",
@@ -266,7 +419,16 @@
    "collectedAt": "2026-12-17T14:36:50+09:00"
   },
   {
-   "title": "世界半導体市場、NVIDIAやSamsungら上位4社で約6割（Omdia）",
+   "title": "ChatGPT Plus、エージェントdotへメールで仕事を頼めるように",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+   "source": "ITmedia",
+   "category": "ai",
+   "publishedAt": "2026-12-16T12:29:00+09:00",
+   "id": "f:e12ef272101d7f0b",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
+  },
+  {
+   "title": "世界半導体市場、上位4社で約6割（Omdia）",
    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news053.html",
    "source": "EE Times Japan",
    "category": "semiconductor",
@@ -275,7 +437,7 @@
    "collectedAt": "2026-12-17T14:36:50+09:00"
   },
   {
-   "title": "ST、シリコンフォトニクス強化でPICadvancedを買収へ",
+   "title": "ST、シリコンフォトニクスのPICadvancedを買収へ",
    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news084.html",
    "source": "EE Times Japan",
    "category": "semiconductor",
@@ -284,7 +446,7 @@
    "collectedAt": "2026-12-17T14:36:50+09:00"
   },
   {
-   "title": "レゾナック、極薄電源をパッケージに内蔵する次世代構想",
+   "title": "レゾナック、極薄電源をパッケージ内蔵するRePLIC構想",
    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news054.html",
    "source": "EE Times Japan",
    "category": "semiconductor",
@@ -293,21 +455,12 @@
    "collectedAt": "2026-12-17T14:36:50+09:00"
   },
   {
-   "title": "Infineonの次世代車載マイコン、CPU性能は競合比最大1.7倍",
+   "title": "Infineon次世代車載マイコン、CPU性能は最大1.7倍",
    "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news044.html",
    "source": "EE Times Japan",
    "category": "semiconductor",
    "publishedAt": "2026-12-16T12:00:00+09:00",
    "id": "f:2e36cdb325d95bc2",
-   "collectedAt": "2026-12-17T14:36:50+09:00"
-  },
-  {
-   "title": "オキサイド、ソニー半導体発の新興と超小型レーザーで連携",
-   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/16/news101.html",
-   "source": "EE Times Japan",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-16T12:00:00+09:00",
-   "id": "f:ab6078b5c9028d2c",
    "collectedAt": "2026-12-17T14:36:50+09:00"
   },
   {
@@ -327,6 +480,33 @@
    "publishedAt": "2026-12-16T12:00:00+09:00",
    "id": "f:b79d14eae14da147",
    "collectedAt": "2026-12-17T14:36:50+09:00"
+  },
+  {
+   "title": "Mac版Geminiのcomputer use、日本でも無料提供",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+   "source": "ITmedia",
+   "category": "ai",
+   "publishedAt": "2026-12-16T11:22:00+09:00",
+   "id": "f:a44de9803abd132e",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
+  },
+  {
+   "title": "NECのAI社員、4カ月で約200体に",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news027.html",
+   "source": "ITmedia",
+   "category": "ai",
+   "publishedAt": "2026-12-16T07:00:00+09:00",
+   "id": "f:1a0824cae960ec88",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
+  },
+  {
+   "title": "防衛向けドローン、プロドローンが仏社と日欧共同提案",
+   "url": "https://newswitch.jp/p/51105",
+   "source": "ニュースイッチ",
+   "category": "defense",
+   "publishedAt": "2026-12-15T12:00:00+09:00",
+   "id": "f:d6b3634b83785ff4",
+   "collectedAt": "2026-12-17T14:49:47+09:00"
   }
  ]
 }
