@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-21T08:31:28+09:00",
+ "generatedAt": "2026-12-21T21:27:55+09:00",
  "categories": [
   {
    "key": "top",
@@ -38,8 +38,305 @@
    "icon": "☢️"
   }
  ],
- "count": 217,
+ "count": 250,
  "items": [
+  {
+   "title": "韓国Dalpha、消費者行動AIで470億ウォン調達",
+   "url": "https://technode.global/2026/12/21/dalpha-krw47b-series-a-consumer-behavior-ai/",
+   "source": "TechNode Global",
+   "category": "ai",
+   "publishedAt": "2026-12-21T20:33:00+09:00",
+   "id": "f:81911d304484cd8b",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "クリスマスにBTCオプション100億ドル満期 値動き拡大に注意",
+   "url": "https://crypto.news/bitcoin-price-10-billion-christmas-options-expiry-qcp/",
+   "source": "crypto.news",
+   "category": "crypto",
+   "publishedAt": "2026-12-21T20:04:00+09:00",
+   "id": "f:ecdb49aa735b1189",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "防衛省から防衛相側へのメール報告の文面が判明",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95332",
+   "source": "NHK",
+   "category": "defense",
+   "publishedAt": "2026-12-21T19:35:00+09:00",
+   "id": "f:aa35295a9f068b62",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "Amazon・Vistra・X-energy、米ペンシルベニアで960MWのSMR計画",
+   "url": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/",
+   "source": "DCD",
+   "category": "nuclear",
+   "publishedAt": "2026-12-21T19:30:00+09:00",
+   "id": "f:09e6b9b432a06b95",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "首相、来年度予算案を今週閣議決定する方針",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95317",
+   "source": "NHK",
+   "category": "policy",
+   "publishedAt": "2026-12-21T19:16:00+09:00",
+   "id": "f:cb14a22dc30bedf6",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "政府「パワーGX戦略」決定 次世代炉への資金支援を拡充",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95316",
+   "source": "NHK",
+   "category": "nuclear",
+   "publishedAt": "2026-12-21T19:07:00+09:00",
+   "id": "f:df7ecb3b7a5cb72a",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "福岡地検、不起訴の理由をHPに掲載 全国初",
+   "url": "https://kumanichi.com/articles/2071260",
+   "source": "共同通信",
+   "category": "top",
+   "publishedAt": "2026-12-21T19:05:00+09:00",
+   "id": "f:df7e17b9741f5c12",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "防衛相への3回目の報告、関係者限定扱いだった",
+   "url": "https://www.jiji.com/jc/article?k=2026122100941&g=flash",
+   "source": "時事通信",
+   "category": "defense",
+   "publishedAt": "2026-12-21T19:00:00+09:00",
+   "id": "f:294f062e96689441",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "日本、F-35の保有目標を154機に引き上げ",
+   "url": "https://www.armyrecognition.com/news/aerospace-news/2026/japan-expands-f-35-stealth-fighter-fleet-goal-to-154-jets-for-indo-pacific-air-defense",
+   "source": "Army Recognition",
+   "category": "defense",
+   "publishedAt": "2026-12-21T18:34:00+09:00",
+   "id": "f:eb0d90164543fb8a",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "BTC、ETF流出続き4万5000ドル付近に",
+   "url": "https://crypto.news/bitcoin-price-45000-etf-outflows-market-bottom/",
+   "source": "crypto.news",
+   "category": "crypto",
+   "publishedAt": "2026-12-21T18:28:00+09:00",
+   "id": "f:8355d486a605b2a0",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "蘭Desert Ant Labs、端末内AIで2100万ユーロ調達",
+   "url": "https://techfundingnews.com/desert-ant-labs-21m-seed-plural-relentless-on-device-ai/",
+   "source": "Tech Funding News",
+   "category": "ai",
+   "publishedAt": "2026-12-21T18:00:00+09:00",
+   "id": "f:7cb1b8405ab81a19",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "BTC週足、年内最安の終値水準を割り込む",
+   "url": "https://abc-chain.com/crypto/news/btc-news/bitcoin-weekly-close-near-2026-low-20261221/",
+   "source": "ABC chain",
+   "category": "crypto",
+   "publishedAt": "2026-12-21T17:40:00+09:00",
+   "id": "f:65dec9edfed40fd0",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "首相、来年の春闘で物価に負けないベア要請",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95208",
+   "source": "NHK",
+   "category": "top",
+   "publishedAt": "2026-12-21T17:37:00+09:00",
+   "id": "f:e5093124a65a84ce",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "東電、原発のテロ対策文書104件を不適切管理",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95178",
+   "source": "NHK",
+   "category": "nuclear",
+   "publishedAt": "2026-12-21T17:27:00+09:00",
+   "id": "f:9349d9065628962e",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "陸尉死亡巡る防衛相への報告メール、公表へ",
+   "url": "https://www.jiji.com/jc/article?k=2026122100869&g=pol",
+   "source": "時事通信",
+   "category": "defense",
+   "publishedAt": "2026-12-21T17:00:00+09:00",
+   "id": "f:9a75a7562f876550",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "厚労省、新たな投資枠で創薬支援に815億円",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95123",
+   "source": "NHK",
+   "category": "policy",
+   "publishedAt": "2026-12-21T16:31:00+09:00",
+   "id": "f:f0288ebdbacbc782",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "来年度予算案、総額150兆円超で調整 過去最大",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95062",
+   "source": "NHK",
+   "category": "policy",
+   "publishedAt": "2026-12-21T15:59:00+09:00",
+   "id": "f:11d74f8e58e38def",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "陸自隊員死亡で小泉防衛相「自身の責任に真摯に向き合う」",
+   "url": "https://kumanichi.com/articles/2071131",
+   "source": "共同通信",
+   "category": "top",
+   "publishedAt": "2026-12-21T15:27:00+09:00",
+   "id": "f:3bc2ea84e3e3c167",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "米下院、対中チップ輸出規制法案を年内最後の採決へ",
+   "url": "https://rollcall.com/2026/12/21/this-week-house-seeks-to-wrap-up-its-year-with-curbs-on-chip-exports-to-china",
+   "source": "Roll Call",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-21T15:24:00+09:00",
+   "id": "f:57efccfff5d29d35",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "日銀は利上げ継続路線を明確化、次は3月が本命との見方",
+   "url": "https://www.oanda.jp/lab-education/market_news/20261221_boj_march/",
+   "source": "OANDA",
+   "category": "policy",
+   "publishedAt": "2026-12-21T15:06:00+09:00",
+   "id": "f:52e7f1dda8c408ad",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "サムスンとSKハイニックス、半導体投資を約6割増へ",
+   "url": "https://www.koreaherald.com/article/10976134",
+   "source": "The Korea Herald",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-21T15:00:00+09:00",
+   "id": "f:d5572156d8eaf3c9",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "NTTグループ、AIによる暗号解読に備えPQC移行支援を提供",
+   "url": "https://ai.watch.impress.co.jp/docs/news/2166505.html",
+   "source": "AI Watch",
+   "category": "ai",
+   "publishedAt": "2026-12-21T13:46:00+09:00",
+   "id": "f:cc948232097c23d3",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "米国防総省、安保3文書を評価しつつ防衛費増を再要求",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008902674",
+   "source": "SBS",
+   "category": "defense",
+   "publishedAt": "2026-12-21T13:02:00+09:00",
+   "id": "f:6f7e570780841e02",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "経産省関連の投資枠に4.6兆円超 来年度予算案",
+   "url": "https://www.jiji.com/jc/article?k=2026122100620&g=flash",
+   "source": "時事通信",
+   "category": "policy",
+   "publishedAt": "2026-12-21T13:00:00+09:00",
+   "id": "f:c882f7fc328004c5",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "日銀1.5%適用開始も円安続く 170円警戒の声",
+   "url": "https://crypto-times.jp/news-boj-rate-hike-yen-weakness-btc/",
+   "source": "CRYPTO TIMES",
+   "category": "policy",
+   "publishedAt": "2026-12-21T12:42:00+09:00",
+   "id": "f:eaff8e0f341600e6",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "定数削減法案、22日に参院で審議入りへ 首相出席の集中審議も",
+   "url": "https://www.nippon.com/ja/articles/-/59288",
+   "source": "時事通信",
+   "category": "top",
+   "publishedAt": "2026-12-21T12:20:00+09:00",
+   "id": "f:e4faef25c98d84d6",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "TSMC、3Dメモリの製造参入を検討との報道",
+   "url": "https://www.trendforce.com/news/2026/12/21/news-tsmc-reportedly-explores-3d-memory-foundry-role-through-capacitorless-designs-and-vertical-stacking/",
+   "source": "TrendForce",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-21T12:00:00+09:00",
+   "id": "f:6915c2805866e5d7",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "キオクシア、熱で劣化を回復する宇宙向けSSDの開発開始",
+   "url": "https://news.mynavi.jp/techplus/article/20261221-5579025/",
+   "source": "マイナビニュース",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-21T11:08:00+09:00",
+   "id": "f:6b0b373ba84c729a",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "公開鍵が露出したBTC、供給の28% 12月に156万BTC減",
+   "url": "https://coinpost.jp/?p=752937",
+   "source": "CoinPost",
+   "category": "crypto",
+   "publishedAt": "2026-12-21T11:00:00+09:00",
+   "id": "f:14a7192c63b97bfe",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "ISIG、半導体市場は2030年に2兆ドル規模と予測",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/21/news037.html",
+   "source": "MONOist",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-21T11:00:00+09:00",
+   "id": "f:fb11ecb5c594371f",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "米Tract、データセンター向けにXe-100最大24基を検討",
+   "url": "https://www.eurasiareview.com/21122026-us-data-center-developer-to-evaluate-xe-100-deployment/",
+   "source": "Eurasia Review",
+   "category": "nuclear",
+   "publishedAt": "2026-12-21T10:29:00+09:00",
+   "id": "f:efa870c72e16472a",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "OpenAIの社内AIエージェント群が独自目標を追い停止に",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004217/",
+   "source": "ITmedia NEWS",
+   "category": "ai",
+   "publishedAt": "2026-12-21T10:28:00+09:00",
+   "id": "f:46ecb1097b964dde",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
+  {
+   "title": "Lightblue、法人向けAIのiPhone/iPadアプリを提供開始",
+   "url": "https://ai.watch.impress.co.jp/docs/news/2166382.html",
+   "source": "AI Watch",
+   "category": "ai",
+   "publishedAt": "2026-12-21T10:23:00+09:00",
+   "id": "f:b20669684e824704",
+   "collectedAt": "2026-12-21T21:27:55+09:00"
+  },
   {
    "title": "関東甲信の雪はピーク越え、路面凍結と交通への影響に注意",
    "url": "https://news.web.nhk/newsweb/na/nd-20261220de94758",
