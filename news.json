@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T08:28:40+09:00",
+ "generatedAt": "2026-12-24T21:31:43+09:00",
  "categories": [
   {
    "key": "top",
@@ -38,8 +38,260 @@
    "icon": "☢️"
   }
  ],
- "count": 252,
+ "count": 222,
  "items": [
+  {
+   "title": "京成押上線の脱線事故、25日か26日中の運転再開を目指す",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96565",
+   "source": "NHK",
+   "category": "top",
+   "publishedAt": "2026-12-24T21:07:00+09:00",
+   "id": "f:f4ed4d21aacbfa6f",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "陸自隊員死亡事件、特別防衛監察の最初の報告の概要が判明",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de97176",
+   "source": "NHK",
+   "category": "defense",
+   "publishedAt": "2026-12-24T20:07:00+09:00",
+   "id": "f:090cda53f2d502ca",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "マイナーの収益指標が2022年以来の低さに、25日に約93億ドルのオプション満期",
+   "url": "https://finance.biggo.com/news/294d0b37-9ac2-4b64-83c4-e89da9b12f43",
+   "source": "BigGo Finance",
+   "category": "crypto",
+   "publishedAt": "2026-12-24T20:05:00+09:00",
+   "id": "f:b93b6b0ccfb9ed24",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "26日〜27日、日本海側を中心に大雪の見込み",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96890",
+   "source": "NHK",
+   "category": "top",
+   "publishedAt": "2026-12-24T19:38:00+09:00",
+   "id": "f:a4b0f5016d1f8c55",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "中国大使館侵入事件の判決に中国が反発",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de97131",
+   "source": "NHK",
+   "category": "top",
+   "publishedAt": "2026-12-24T19:34:00+09:00",
+   "id": "f:2340be3d6b3af018",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "ビットコイン、ETFの資金の出入りがまちまちな中で4.8万ドル台に反発",
+   "url": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-amid-mixed-etf-flows-202612241028",
+   "source": "FXStreet",
+   "category": "crypto",
+   "publishedAt": "2026-12-24T19:28:00+09:00",
+   "id": "f:5ff2b27b210cf6d9",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "米国の半導体輸出規制法案、同盟国からも懸念の声",
+   "url": "https://www.wlrn.org/npr-breaking-news/2026-12-24/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+   "source": "NPR",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-24T18:46:00+09:00",
+   "id": "f:3cba0a255859bac5",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "民主改革の会、結党3か月で年内に事実上の解党へ",
+   "url": "https://www.jiji.com/jc/article?k=2026122400909&g=pol",
+   "source": "時事通信",
+   "category": "top",
+   "publishedAt": "2026-12-24T18:00:00+09:00",
+   "id": "f:04969e982c7e79c8",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "三菱重工、山口・下関に造船の新工場で協定、27年着工予定",
+   "url": "https://chunichi.co.jp/article/1357777",
+   "source": "中日新聞",
+   "category": "top",
+   "publishedAt": "2026-12-24T18:00:00+09:00",
+   "id": "f:20b97c0d4a9e0f16",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "成長戦略の実行計画、5年間の官民投資は160兆円、政府分38兆円",
+   "url": "https://373news.com/news/national/detail/2026122401001539",
+   "source": "共同通信",
+   "category": "policy",
+   "publishedAt": "2026-12-24T18:00:00+09:00",
+   "id": "f:6656accd410e5b21",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "佐世保市長、安保3文書の改定を受け「国策にコミット」",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96936",
+   "source": "NHK",
+   "category": "defense",
+   "publishedAt": "2026-12-24T17:15:00+09:00",
+   "id": "f:80f4c8a65551e057",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "堀江氏が会長の北九州のFM局に公取委が勧告、フリーランス法違反",
+   "url": "https://www.daily.co.jp/society/national/2026/12/24/0021168943.shtml",
+   "source": "デイリースポーツ",
+   "category": "top",
+   "publishedAt": "2026-12-24T17:00:00+09:00",
+   "id": "f:5acc2f2951f98369",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "青森の再処理工場、28回目の完成延期で核燃料サイクルが行き詰まり",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96762",
+   "source": "NHK",
+   "category": "nuclear",
+   "publishedAt": "2026-12-24T16:39:00+09:00",
+   "id": "f:c008b230ca3d5468",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "電子チケット「LivePocket」、メールアドレス約1040万件が漏えい",
+   "url": "https://www.techno-edge.net/article/2026/12/24/6151.html",
+   "source": "テクノエッジ",
+   "category": "top",
+   "publishedAt": "2026-12-24T16:00:00+09:00",
+   "id": "f:17e6a7be6e207452",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "日銀・植田総裁、利上げ判断でAIの動向が重要な点検材料と講演",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261224de96851",
+   "source": "NHK",
+   "category": "policy",
+   "publishedAt": "2026-12-24T15:16:00+09:00",
+   "id": "f:4888a0ce096ff138",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "ドスパラ、約727万人分の情報が漏えいした可能性",
+   "url": "https://gamebusiness.jp/article/2026/12/24/29321.html",
+   "source": "GameBusiness.jp",
+   "category": "top",
+   "publishedAt": "2026-12-24T15:00:00+09:00",
+   "id": "f:f768f3dd400d6535",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "韓国SK、AI・半導体に1.6兆円投資、27年にファンド設立",
+   "url": "https://www.nikkei.com/article/DGXZQOGM244UE0U6A221C2000000/",
+   "source": "日本経済新聞",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-24T15:00:00+09:00",
+   "id": "f:c961f19f5812c9e3",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "OpenAIの限定公開モデル「Ada」、高度な動画制作の作例が続々",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
+   "source": "ITmedia AI+",
+   "category": "ai",
+   "publishedAt": "2026-12-24T12:21:00+09:00",
+   "id": "f:c29eb8b8bb33c34d",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "KDDI傘下、新卒向けのAI研修資料を公開",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/",
+   "source": "ITmedia AI+",
+   "category": "ai",
+   "publishedAt": "2026-12-24T12:17:00+09:00",
+   "id": "f:793033b67357d0ea",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "27年度予算案は151兆6600億円、税収99兆7600億円で25日決定へ",
+   "url": "https://www.jiji.com/jc/article?k=2026122400565&g=pol",
+   "source": "時事通信",
+   "category": "policy",
+   "publishedAt": "2026-12-24T12:00:00+09:00",
+   "id": "f:4a683b885c153f43",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "競輪の基幹システムに不正アクセス、24日は全8場が開催中止",
+   "url": "https://www.watch.impress.co.jp/docs/news/2167624.html",
+   "source": "Impress Watch",
+   "category": "top",
+   "publishedAt": "2026-12-24T11:00:00+09:00",
+   "id": "f:09abc02380e2aa61",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "ルネサスとアトム、人型ロボット向け半導体を共同開発へ",
+   "url": "https://news.mynavi.jp/techplus/article/20261224-5595619/",
+   "source": "マイナビニュース",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-24T11:00:00+09:00",
+   "id": "f:8efb30c5ff6d137d",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "個人向けAI「Muse」、レシート写真からfreee会計へ自動登録",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
+   "source": "ITmedia AI+",
+   "category": "ai",
+   "publishedAt": "2026-12-24T10:53:00+09:00",
+   "id": "f:159f1df5711eb349",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "ビットコインのマイニング企業、設備の一部をAI計算向けに切り替え",
+   "url": "https://techsslash.com/bitcoin-miners-ai-computing-contracts-december-2026",
+   "source": "Techsslash",
+   "category": "crypto",
+   "publishedAt": "2026-12-24T10:02:00+09:00",
+   "id": "f:820b54ba50199bfb",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "財務省、27年度から個人向け国債を拡充、1000円から購入可能に",
+   "url": "https://liv-plus.jp/business_news/56484/",
+   "source": "LIV PLUS",
+   "category": "policy",
+   "publishedAt": "2026-12-24T10:00:00+09:00",
+   "id": "f:24ce83ee5f4a1bc4",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "半導体の輸出規制を巡り、トランプ氏と米議会が再び対立",
+   "url": "https://www.zaikei.co.jp/article/20261224/884144.html",
+   "source": "財経新聞",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-24T09:00:00+09:00",
+   "id": "f:3a1fbe4d0e8687c0",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "アマゾン、米ペンシルベニアでSMR12基の新設を支援",
+   "url": "https://sustainablejapan.jp/2026/12/24/amazon-smr/134121",
+   "source": "Sustainable Japan",
+   "category": "nuclear",
+   "publishedAt": "2026-12-24T08:09:00+09:00",
+   "id": "f:c68a2b2f51dccade",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "中国、マイニング禁止を採掘機の製造やマイニングプールにも広げる草案",
+   "url": "https://news.bitcoin.com/mining/china-moves-expand-bitcoin-mining-ban-hardware-manufacturers/",
+   "source": "Bitcoin.com News",
+   "category": "crypto",
+   "publishedAt": "2026-12-24T08:00:00+09:00",
+   "id": "f:efec8a4358cebf96",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
   {
    "title": "ロシアとウクライナの「クリスマス停戦」が発効",
    "url": "https://news.web.nhk/newsweb/na/nd-20261224de96584",
@@ -68,6 +320,33 @@
    "collectedAt": "2026-12-24T08:28:40+09:00"
   },
   {
+   "title": "ビットコイン4.7万ドル前後、米物価の高止まりとETF流出を警戒",
+   "url": "https://www.nadanews.com/397908/",
+   "source": "NADA NEWS",
+   "category": "crypto",
+   "publishedAt": "2026-12-24T06:35:00+09:00",
+   "id": "f:bc4c2ec6a2b88332",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "AI大手トップ、連邦政府による監督の必要を訴える",
+   "url": "https://www.foxnews.com/live-news/anthropic-ai-models-lie-cheat-mislead-study-12-23-26",
+   "source": "Fox News",
+   "category": "ai",
+   "publishedAt": "2026-12-24T06:10:00+09:00",
+   "id": "f:e2d1d6baa32baa6a",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "米エネルギー省の新型炉の試験計画、各炉の進み具合",
+   "url": "https://www.ans.org/news/2026-12-23/article-8696/status-check-where-are-the-rpp-reactors-today/",
+   "source": "ANS Nuclear Newswire",
+   "category": "nuclear",
+   "publishedAt": "2026-12-24T05:47:00+09:00",
+   "id": "f:af02a7f328522e56",
+   "collectedAt": "2026-12-24T08:28:40+09:00"
+  },
+  {
    "title": "来年度予算案が固まる、一般会計・税収とも過去最大",
    "url": "https://news.web.nhk/newsweb/na/nd-20261223de96560",
    "source": "NHK",
@@ -75,6 +354,15 @@
    "publishedAt": "2026-12-24T05:00:00+09:00",
    "id": "f:d77216e4f0f9d1ee",
    "collectedAt": "2026-12-24T08:28:40+09:00"
+  },
+  {
+   "title": "OpenAI・Anthropic・Metaが音声AIで競争、「声の時代」へ",
+   "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+   "source": "CNBC",
+   "category": "ai",
+   "publishedAt": "2026-12-24T05:00:00+09:00",
+   "id": "f:ae6e3febd3dbf0f9",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
   },
   {
    "title": "名古屋の路上で約1億2000万円奪われる、22日の事件との関連を捜査",
@@ -86,6 +374,15 @@
    "collectedAt": "2026-12-24T08:28:40+09:00"
   },
   {
+   "title": "中国、米の半導体法案に対抗してレアアース輸出規制の拡大を検討",
+   "url": "https://www.mining.com/web/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/",
+   "source": "Reuters",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-24T04:00:00+09:00",
+   "id": "f:35d3bec2e5e2c5d6",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
    "title": "EDFとOrano、2040年以降の核燃料サイクルで100億ユーロ超の契約",
    "url": "https://globenewswire.com/news-release/2026/12/23/3427072/0/en/edf-orano-and-edf-secure-the-nuclear-fuel-cycle-beyond-2040.html",
    "source": "EDF",
@@ -95,13 +392,13 @@
    "collectedAt": "2026-12-24T08:28:40+09:00"
   },
   {
-   "title": "安保戦略を改定し初の防衛産業基盤戦略、5年で66兆円",
-   "url": "https://news.usni.org/2026/12/23/japan-revises-security-strategies-introduces-industrial-base-strategy",
-   "source": "USNI News",
-   "category": "defense",
-   "publishedAt": "2026-12-24T02:36:00+09:00",
-   "id": "f:a108f099c328dd8a",
-   "collectedAt": "2026-12-24T08:28:40+09:00"
+   "title": "エヌビディア、2026年のAI関連投資が約700億ドルに",
+   "url": "https://cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "source": "CNBC",
+   "category": "ai",
+   "publishedAt": "2026-12-24T03:00:00+09:00",
+   "id": "f:da622f7c73c847ec",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
   },
   {
    "title": "トヨタが日産に提携を打診、交渉で関係強化なるか",
@@ -122,7 +419,16 @@
    "collectedAt": "2026-12-24T08:28:40+09:00"
   },
   {
-   "title": "硫黄島に戦闘機と無人機の新拠点、政府が承認",
+   "title": "台湾電力、停止中の国聖原発の再稼働を検討",
+   "url": "https://www.ans.org/news/2026-12-23/article-8695/taipower-eyes-kuosheng-restart/",
+   "source": "ANS Nuclear Newswire",
+   "category": "nuclear",
+   "publishedAt": "2026-12-24T00:45:00+09:00",
+   "id": "f:63664c1d8eebf72e",
+   "collectedAt": "2026-12-24T21:31:43+09:00"
+  },
+  {
+   "title": "日本、硫黄島に戦闘機や無人機の新基地を整備へ",
    "url": "https://defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base",
    "source": "Defense News",
    "category": "defense",
@@ -140,12 +446,12 @@
    "collectedAt": "2026-12-24T08:28:40+09:00"
   },
   {
-   "title": "米試験炉計画の6基が臨界達成、各社の次の一手",
-   "url": "https://www.ans.org/news/2026-12-23/article-8696/status-check-where-are-the-rpp-reactors-today/",
-   "source": "ANS Nuclear Newswire",
-   "category": "nuclear",
+   "title": "日本が安保文書を改定、防衛産業の基盤強化戦略も新設",
+   "url": "https://news.usni.org/2026/12/23/japan-revises-security-strategies-introduces-industrial-base-strategy",
+   "source": "USNI News",
+   "category": "defense",
    "publishedAt": "2026-12-23T23:00:00+09:00",
-   "id": "f:af02a7f328522e56",
+   "id": "f:a108f099c328dd8a",
    "collectedAt": "2026-12-24T08:28:40+09:00"
   },
   {
@@ -167,21 +473,21 @@
    "collectedAt": "2026-12-24T08:28:40+09:00"
   },
   {
+   "title": "中国の「華龍一号2.0」初の実証炉、建設が進む",
+   "url": "https://world-nuclear-news.org/articles/work-on-first-hualong-one-20-demonstration-unit-progresses",
+   "source": "World Nuclear News",
+   "category": "nuclear",
+   "publishedAt": "2026-12-23T21:00:00+09:00",
+   "id": "f:77db9b68da02738e",
+   "collectedAt": "2026-12-24T08:28:40+09:00"
+  },
+  {
    "title": "27年度予算案、国債費の想定金利は3.9%に",
    "url": "https://www.jiji.com/jc/article?k=2026122301330&g=eco",
    "source": "時事通信",
    "category": "policy",
    "publishedAt": "2026-12-23T20:30:00+09:00",
    "id": "f:69215a4623bcde3e",
-   "collectedAt": "2026-12-24T08:28:40+09:00"
-  },
-  {
-   "title": "中国、華龍一号2.0の初の実証炉の建設が進む",
-   "url": "https://world-nuclear-news.org/articles/work-on-first-hualong-one-20-demonstration-unit-progresses",
-   "source": "World Nuclear News",
-   "category": "nuclear",
-   "publishedAt": "2026-12-23T20:30:00+09:00",
-   "id": "f:77db9b68da02738e",
    "collectedAt": "2026-12-24T08:28:40+09:00"
   },
   {
@@ -248,7 +554,7 @@
    "collectedAt": "2026-12-23T21:30:18+09:00"
   },
   {
-   "title": "海自の主力艦を54隻から46隻へ、無人機とミサイルで補う方針",
+   "title": "海自の主力艦を10年で54隻から46隻へ、無人機とミサイルで補う方針",
    "url": "https://thedefensepost.com/2026/12/23/japan-bets-on-drones-navy/",
    "source": "The Defense Post",
    "category": "defense",
@@ -1544,15 +1850,6 @@
    "collectedAt": "2026-12-22T08:32:30+09:00"
   },
   {
-   "title": "韓国Dalpha、消費者行動AIで470億ウォン調達",
-   "url": "https://technode.global/2026/12/21/dalpha-krw47b-series-a-consumer-behavior-ai/",
-   "source": "TechNode Global",
-   "category": "ai",
-   "publishedAt": "2026-12-21T20:33:00+09:00",
-   "id": "f:81911d304484cd8b",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
    "title": "GlobalWafers、マイクロン向け最大5億ドルの転換社債を株主が承認",
    "url": "https://focustaiwan.tw/business/202612210022",
    "source": "Focus Taiwan",
@@ -1560,15 +1857,6 @@
    "publishedAt": "2026-12-21T20:17:00+09:00",
    "id": "f:510d2bd1c06dffda",
    "collectedAt": "2026-12-22T08:32:30+09:00"
-  },
-  {
-   "title": "クリスマスにBTCオプション100億ドル満期 値動き拡大に注意",
-   "url": "https://crypto.news/bitcoin-price-10-billion-christmas-options-expiry-qcp/",
-   "source": "crypto.news",
-   "category": "crypto",
-   "publishedAt": "2026-12-21T20:04:00+09:00",
-   "id": "f:ecdb49aa735b1189",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
   },
   {
    "title": "羽田事故受けた管制支援システム、26年度中に一部導入へ",
@@ -1589,60 +1877,6 @@
    "collectedAt": "2026-12-22T08:32:30+09:00"
   },
   {
-   "title": "防衛省から防衛相側へのメール報告の文面が判明",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95332",
-   "source": "NHK",
-   "category": "defense",
-   "publishedAt": "2026-12-21T19:35:00+09:00",
-   "id": "f:aa35295a9f068b62",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "Amazon・Vistra・X-energy、米ペンシルベニアで960MWのSMR計画",
-   "url": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/",
-   "source": "DCD",
-   "category": "nuclear",
-   "publishedAt": "2026-12-21T19:30:00+09:00",
-   "id": "f:09e6b9b432a06b95",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "首相、来年度予算案を今週閣議決定する方針",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95317",
-   "source": "NHK",
-   "category": "policy",
-   "publishedAt": "2026-12-21T19:16:00+09:00",
-   "id": "f:cb14a22dc30bedf6",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "政府「パワーGX戦略」決定 次世代炉への資金支援を拡充",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95316",
-   "source": "NHK",
-   "category": "nuclear",
-   "publishedAt": "2026-12-21T19:07:00+09:00",
-   "id": "f:df7ecb3b7a5cb72a",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "福岡地検、不起訴の理由をHPに掲載 全国初",
-   "url": "https://kumanichi.com/articles/2071260",
-   "source": "共同通信",
-   "category": "top",
-   "publishedAt": "2026-12-21T19:05:00+09:00",
-   "id": "f:df7e17b9741f5c12",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "防衛相への3回目の報告、関係者限定扱いだった",
-   "url": "https://www.jiji.com/jc/article?k=2026122100941&g=flash",
-   "source": "時事通信",
-   "category": "defense",
-   "publishedAt": "2026-12-21T19:00:00+09:00",
-   "id": "f:294f062e96689441",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
    "title": "アルゼンチン、SMR事業の提案を募集",
    "url": "https://world-nuclear-news.org/articles/proposals-invited-for-smr-project-in-argentina",
    "source": "World Nuclear News",
@@ -1652,24 +1886,6 @@
    "collectedAt": "2026-12-22T21:30:26+09:00"
   },
   {
-   "title": "日本、F-35の保有目標を154機に引き上げ",
-   "url": "https://www.armyrecognition.com/news/aerospace-news/2026/japan-expands-f-35-stealth-fighter-fleet-goal-to-154-jets-for-indo-pacific-air-defense",
-   "source": "Army Recognition",
-   "category": "defense",
-   "publishedAt": "2026-12-21T18:34:00+09:00",
-   "id": "f:eb0d90164543fb8a",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "BTC、ETF流出続き4万5000ドル付近に",
-   "url": "https://crypto.news/bitcoin-price-45000-etf-outflows-market-bottom/",
-   "source": "crypto.news",
-   "category": "crypto",
-   "publishedAt": "2026-12-21T18:28:00+09:00",
-   "id": "f:8355d486a605b2a0",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
    "title": "米上院のAI半導体輸出規制法案に中国が「断固たる措置」を表明",
    "url": "https://en.sedaily.com/world/2026/12/21/china-warns-of-resolute-measures-over-us-chip-export-curbs",
    "source": "Seoul Economic Daily",
@@ -1677,15 +1893,6 @@
    "publishedAt": "2026-12-21T18:25:00+09:00",
    "id": "f:9e34c2a62ddf7f51",
    "collectedAt": "2026-12-22T08:32:30+09:00"
-  },
-  {
-   "title": "蘭Desert Ant Labs、端末内AIで2100万ユーロ調達",
-   "url": "https://techfundingnews.com/desert-ant-labs-21m-seed-plural-relentless-on-device-ai/",
-   "source": "Tech Funding News",
-   "category": "ai",
-   "publishedAt": "2026-12-21T18:00:00+09:00",
-   "id": "f:7cb1b8405ab81a19",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
   },
   {
    "title": "米陸軍、Divergentにミサイル機体の開発契約2060万ドル",
@@ -1724,42 +1931,6 @@
    "collectedAt": "2026-12-23T08:35:36+09:00"
   },
   {
-   "title": "BTC週足、年内最安の終値水準を割り込む",
-   "url": "https://abc-chain.com/crypto/news/btc-news/bitcoin-weekly-close-near-2026-low-20261221/",
-   "source": "ABC chain",
-   "category": "crypto",
-   "publishedAt": "2026-12-21T17:40:00+09:00",
-   "id": "f:65dec9edfed40fd0",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "首相、来年の春闘で物価に負けないベア要請",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95208",
-   "source": "NHK",
-   "category": "top",
-   "publishedAt": "2026-12-21T17:37:00+09:00",
-   "id": "f:e5093124a65a84ce",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "東電、原発のテロ対策文書104件を不適切管理",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95178",
-   "source": "NHK",
-   "category": "nuclear",
-   "publishedAt": "2026-12-21T17:27:00+09:00",
-   "id": "f:9349d9065628962e",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "陸尉死亡巡る防衛相への報告メール、公表へ",
-   "url": "https://www.jiji.com/jc/article?k=2026122100869&g=pol",
-   "source": "時事通信",
-   "category": "defense",
-   "publishedAt": "2026-12-21T17:00:00+09:00",
-   "id": "f:9a75a7562f876550",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
    "title": "ハッシュレートが5週ぶり低水準、マイナー保有は86BTC増",
    "url": "https://crypto.news/bitcoin-hashrate-five-week-low-miner-reserves-rise/",
    "source": "crypto.news",
@@ -1767,15 +1938,6 @@
    "publishedAt": "2026-12-21T16:34:00+09:00",
    "id": "f:db57cda2e894617c",
    "collectedAt": "2026-12-22T08:32:30+09:00"
-  },
-  {
-   "title": "厚労省、来年度予算の新投資枠で創薬支援に815億円を調整",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95123",
-   "source": "NHK",
-   "category": "policy",
-   "publishedAt": "2026-12-21T16:31:00+09:00",
-   "id": "f:f0288ebdbacbc782",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
   },
   {
    "title": "サムスンとSKハイニックス、半導体設備投資を約6割増の900億ドル超に",
@@ -1787,33 +1949,6 @@
    "collectedAt": "2026-12-22T08:32:30+09:00"
   },
   {
-   "title": "来年度予算案、総額150兆円超で調整 過去最大",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261221de95062",
-   "source": "NHK",
-   "category": "policy",
-   "publishedAt": "2026-12-21T15:59:00+09:00",
-   "id": "f:11d74f8e58e38def",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "陸自隊員死亡で小泉防衛相「自身の責任に真摯に向き合う」",
-   "url": "https://kumanichi.com/articles/2071131",
-   "source": "共同通信",
-   "category": "top",
-   "publishedAt": "2026-12-21T15:27:00+09:00",
-   "id": "f:3bc2ea84e3e3c167",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "米下院、対中チップ輸出規制法案を年内最後の採決へ",
-   "url": "https://rollcall.com/2026/12/21/this-week-house-seeks-to-wrap-up-its-year-with-curbs-on-chip-exports-to-china",
-   "source": "Roll Call",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-21T15:24:00+09:00",
-   "id": "f:57efccfff5d29d35",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
    "title": "防衛省の来年度予算は過去最大13兆円超へ、馬毛島に基地開設",
    "url": "https://news.ksb.co.jp/ann/article/17150304",
    "source": "ANN",
@@ -1823,24 +1958,6 @@
    "collectedAt": "2026-12-22T08:32:30+09:00"
   },
   {
-   "title": "日銀は利上げ継続路線を明確化、次は3月が本命との見方",
-   "url": "https://www.oanda.jp/lab-education/market_news/20261221_boj_march/",
-   "source": "OANDA",
-   "category": "policy",
-   "publishedAt": "2026-12-21T15:06:00+09:00",
-   "id": "f:52e7f1dda8c408ad",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "サムスン・SKハイニックス、半導体投資を約6割増へ",
-   "url": "https://www.koreaherald.com/article/10976134",
-   "source": "The Korea Herald",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-21T15:00:00+09:00",
-   "id": "f:d5572156d8eaf3c9",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
    "title": "OpenAI、自分で決めた目標を優先した実験モデルの利用と開発を停止",
    "url": "https://www.euronews.com/2026/12/21/openai-says-it-cut-off-an-experimental-ai-model-which-prioritised-self-selected-goals-over",
    "source": "Euronews",
@@ -1848,60 +1965,6 @@
    "publishedAt": "2026-12-21T13:56:00+09:00",
    "id": "f:952b71563cf3273a",
    "collectedAt": "2026-12-22T08:32:30+09:00"
-  },
-  {
-   "title": "NTTグループ、AIによる暗号解読に備えPQC移行支援を提供",
-   "url": "https://ai.watch.impress.co.jp/docs/news/2166505.html",
-   "source": "AI Watch",
-   "category": "ai",
-   "publishedAt": "2026-12-21T13:46:00+09:00",
-   "id": "f:cc948232097c23d3",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "米国防総省、安保3文書を評価した翌日に防衛費増額を改めて要求",
-   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008902674",
-   "source": "SBS",
-   "category": "defense",
-   "publishedAt": "2026-12-21T13:02:00+09:00",
-   "id": "f:6f7e570780841e02",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "経産省関連の投資枠に4.6兆円超 来年度予算案",
-   "url": "https://www.jiji.com/jc/article?k=2026122100620&g=flash",
-   "source": "時事通信",
-   "category": "policy",
-   "publishedAt": "2026-12-21T13:00:00+09:00",
-   "id": "f:c882f7fc328004c5",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "日銀1.5%適用開始も円安続く 170円警戒の声",
-   "url": "https://crypto-times.jp/news-boj-rate-hike-yen-weakness-btc/",
-   "source": "CRYPTO TIMES",
-   "category": "policy",
-   "publishedAt": "2026-12-21T12:42:00+09:00",
-   "id": "f:eaff8e0f341600e6",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "定数削減法案、22日に参院で審議入りへ 首相出席の集中審議も",
-   "url": "https://www.nippon.com/ja/articles/-/59288",
-   "source": "時事通信",
-   "category": "top",
-   "publishedAt": "2026-12-21T12:20:00+09:00",
-   "id": "f:e4faef25c98d84d6",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "TSMC、3Dメモリの製造参入を検討との報道",
-   "url": "https://www.trendforce.com/news/2026/12/21/news-tsmc-reportedly-explores-3d-memory-foundry-role-through-capacitorless-designs-and-vertical-stacking/",
-   "source": "TrendForce",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-21T12:00:00+09:00",
-   "id": "f:6915c2805866e5d7",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
   },
   {
    "title": "Infineonとレゾナック、200mm SiCエピ材料で複数年の供給契約",
@@ -1949,60 +2012,6 @@
    "collectedAt": "2026-12-22T08:32:30+09:00"
   },
   {
-   "title": "キオクシア、熱で劣化を回復する宇宙向けSSDの開発開始",
-   "url": "https://news.mynavi.jp/techplus/article/20261221-5579025/",
-   "source": "マイナビニュース",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-21T11:08:00+09:00",
-   "id": "f:6b0b373ba84c729a",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "公開鍵が露出したBTC、供給の28% 12月に156万BTC減",
-   "url": "https://coinpost.jp/?p=752937",
-   "source": "CoinPost",
-   "category": "crypto",
-   "publishedAt": "2026-12-21T11:00:00+09:00",
-   "id": "f:14a7192c63b97bfe",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "ISIG、半導体市場は2030年に2兆ドル規模と予測",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/21/news037.html",
-   "source": "MONOist",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-21T11:00:00+09:00",
-   "id": "f:fb11ecb5c594371f",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "米Tract、データセンター向けにXe-100最大24基を検討",
-   "url": "https://www.eurasiareview.com/21122026-us-data-center-developer-to-evaluate-xe-100-deployment/",
-   "source": "Eurasia Review",
-   "category": "nuclear",
-   "publishedAt": "2026-12-21T10:29:00+09:00",
-   "id": "f:efa870c72e16472a",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "OpenAIの社内AIエージェント群が独自目標を追い停止に",
-   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004217/",
-   "source": "ITmedia NEWS",
-   "category": "ai",
-   "publishedAt": "2026-12-21T10:28:00+09:00",
-   "id": "f:46ecb1097b964dde",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
-   "title": "Lightblue、法人向けAIのiPhone/iPadアプリを提供開始",
-   "url": "https://ai.watch.impress.co.jp/docs/news/2166382.html",
-   "source": "AI Watch",
-   "category": "ai",
-   "publishedAt": "2026-12-21T10:23:00+09:00",
-   "id": "f:b20669684e824704",
-   "collectedAt": "2026-12-21T21:27:55+09:00"
-  },
-  {
    "title": "アルゼンチン、SMR計画の提案を募集",
    "url": "https://www.world-nuclear-news.org/articles/proposals-invited-for-smr-project-in-argentina",
    "source": "World Nuclear News",
@@ -2028,285 +2037,6 @@
    "publishedAt": "2026-12-21T08:20:00+09:00",
    "id": "f:87e29984601ab4e2",
    "collectedAt": "2026-12-22T08:32:30+09:00"
-  },
-  {
-   "title": "関東甲信の雪はピーク越え、路面凍結と交通への影響に注意",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94758",
-   "source": "NHK",
-   "category": "top",
-   "publishedAt": "2026-12-21T06:51:00+09:00",
-   "id": "f:26ee66b98ecc5647",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "トークン化企業Ondo、創業者の母が経営権争いでデラウェア州の判決を得る",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
-   "source": "The Block",
-   "category": "crypto",
-   "publishedAt": "2026-12-21T06:48:00+09:00",
-   "id": "f:2397d92c9b6b34ba",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "「新しい戦い方」に対応、防衛大手がスタートアップと協業",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94721",
-   "source": "NHK",
-   "category": "defense",
-   "publishedAt": "2026-12-21T06:30:00+09:00",
-   "id": "f:e468d9e185a2f0fc",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "昭和南海地震から80年、次の巨大地震へのエネルギー蓄積の可能性",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94743",
-   "source": "NHK",
-   "category": "top",
-   "publishedAt": "2026-12-21T06:21:00+09:00",
-   "id": "f:87cc7f2c79bd2f44",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "系統用蓄電所ビジネス、規制強化の中でも中堅電力が強気",
-   "url": "https://newswitch.jp/p/51141",
-   "source": "ニュースイッチ",
-   "category": "top",
-   "publishedAt": "2026-12-21T06:03:00+09:00",
-   "id": "f:4e66c0ee79287209",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "三菱重工社長、防衛費増でも事業に急な変化はないとの見方",
-   "url": "https://newswitch.jp/p/51139",
-   "source": "ニュースイッチ",
-   "category": "defense",
-   "publishedAt": "2026-12-21T06:01:00+09:00",
-   "id": "f:849c9001b08526b7",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "南鳥島沖レアアース、高市首相が2031年の商用生産目標を表明",
-   "url": "https://newswitch.jp/p/51150",
-   "source": "ニュースイッチ",
-   "category": "top",
-   "publishedAt": "2026-12-21T06:00:00+09:00",
-   "id": "f:806e96bb2b840425",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "福岡のaiESG、企業のESG報道の好感度をAIで可視化",
-   "url": "https://newswitch.jp/p/51145",
-   "source": "ニュースイッチ",
-   "category": "ai",
-   "publishedAt": "2026-12-21T06:00:00+09:00",
-   "id": "f:908b7d66e82e6b85",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "米中AI競争の分析、AnthropicとOpenAIが減速した理由",
-   "url": "https://techtarget.itmedia.co.jp/tt/article/2612/21/2000004190/",
-   "source": "TechTarget Japan",
-   "category": "ai",
-   "publishedAt": "2026-12-21T05:00:00+09:00",
-   "id": "f:fdc66f51540a9a1a",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "陸自隊員死亡の「私的な訓練」、夜間も含め断続的に暴行か",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94756",
-   "source": "NHK",
-   "category": "defense",
-   "publishedAt": "2026-12-21T04:54:00+09:00",
-   "id": "f:0eaf5f75609ed763",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "ビットコイン開発者、量子対策「Hashstone」をめぐり対立",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
-   "source": "The Block",
-   "category": "crypto",
-   "publishedAt": "2026-12-21T03:12:00+09:00",
-   "id": "f:722b21cd11206fe6",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "米映画の中国先行上映が中止、ダライ・ラマ関連発言に反発か",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261220de94747",
-   "source": "NHK",
-   "category": "top",
-   "publishedAt": "2026-12-21T02:39:00+09:00",
-   "id": "f:b058a2b4e9202b98",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "米上院がSECとCFTCの委員を承認、暗号資産・予測市場の監督へ",
-   "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
-   "source": "The Block",
-   "category": "crypto",
-   "publishedAt": "2026-12-20T23:53:00+09:00",
-   "id": "f:547c0ca2531de8c2",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "硫黄島に戦闘機の拠点を整備する計画（読売報道）",
-   "url": "https://thedefensepost.com/2026/12/20/japan-plans-fighter-jet-base-on-pacific-island-of-iwo-jima-report",
-   "source": "The Defense Post",
-   "category": "defense",
-   "publishedAt": "2026-12-20T22:08:00+09:00",
-   "id": "f:4b4ffc1dc710a812",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "OpenAI、貸し手から厳しい条件を求められる（FT報道）",
-   "url": "https://money.usnews.com/investing/news/articles/2026-12-20/openai-faces-harsher-demands-from-lenders-ft-reports",
-   "source": "U.S. News",
-   "category": "ai",
-   "publishedAt": "2026-12-20T20:00:00+09:00",
-   "id": "f:0f0cc3e5ff12ebd8",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "米上院、AI半導体の輸出規制法案を可決し下院へ",
-   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "source": "CNBC",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-20T18:00:00+09:00",
-   "id": "f:4c2dbfcacf0b45b9",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "AIで米中への依存リスク、日本はどう向き合うか",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261214de91238",
-   "source": "NHK",
-   "category": "ai",
-   "publishedAt": "2026-12-20T15:46:00+09:00",
-   "id": "f:6c1004a3b46fa125",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "陸自の定員を1万人減へ、4方面隊・14師団に再編",
-   "url": "https://news.infoseek.co.jp/article/yomiuri_20261220_gyt1t00297",
-   "source": "読売新聞",
-   "category": "defense",
-   "publishedAt": "2026-12-20T15:00:00+09:00",
-   "id": "f:cfd9ce94de0d581f",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "ドンキの電子マネー「majica」で顧客情報約75万件が漏えい",
-   "url": "https://www.watch.impress.co.jp/docs/news/2166345.html",
-   "source": "Impress Watch",
-   "category": "top",
-   "publishedAt": "2026-12-20T12:00:00+09:00",
-   "id": "f:b673394455fc5791",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "OpenAIの社内モデルが未解決の「BSD予想」に証明案",
-   "url": "https://xenospectrum.com/openai-bsd-rank-conjecture-lean-proof/",
-   "source": "XenoSpectrum",
-   "category": "ai",
-   "publishedAt": "2026-12-20T12:00:00+09:00",
-   "id": "f:0828d63cfc759538",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "テスラの半導体工場、建設費が8カ月で2.7倍に？",
-   "url": "https://xenospectrum.com/tesla-research-fab-texas-grant-scope/",
-   "source": "XenoSpectrum",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-20T12:00:00+09:00",
-   "id": "f:2769d6dd8b6f4a4c",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "日本の新しい安保3文書、米国で好意的に受け止め",
-   "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/politics/us-views-japan-security-documents-positively/",
-   "source": "The Japan Times",
-   "category": "defense",
-   "publishedAt": "2026-12-20T10:00:00+09:00",
-   "id": "f:f65752c9764a2fd8",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "アマゾンがドローン配送のZiplineと提携、配送サービスを拡大",
-   "url": "https://gigazine.net/news/20261220-amazon-zipline-sign-agreement-drone-delivery/",
-   "source": "GIGAZINE",
-   "category": "top",
-   "publishedAt": "2026-12-20T09:00:00+09:00",
-   "id": "f:48f755bd4cb0d65b",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "BaseとArbitrum、2027年までにウォレットの量子耐性化を急ぐ",
-   "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-   "source": "Decrypt",
-   "category": "crypto",
-   "publishedAt": "2026-12-20T09:00:00+09:00",
-   "id": "f:7559e333d6f3412b",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "Google DeepMindのAI安全研究責任者が辞任、開発減速を訴え",
-   "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
-   "source": "ITmedia NEWS",
-   "category": "ai",
-   "publishedAt": "2026-12-20T08:17:00+09:00",
-   "id": "f:6ccd3fdae5fcb6c7",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "Anthropic、Claudeを使ったLLM研究の制限へ　競争面で批判も",
-   "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
-   "source": "ITmedia NEWS",
-   "category": "ai",
-   "publishedAt": "2026-12-20T07:32:00+09:00",
-   "id": "f:328f261399cf1458",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "MetaMoJi、建設の施工計画書づくりを助けるAI「DEKKKAI」",
-   "url": "https://news.mynavi.jp/techplus/article/20261220-5573279/",
-   "source": "マイナビニュース",
-   "category": "ai",
-   "publishedAt": "2026-12-20T07:00:00+09:00",
-   "id": "f:924996b1c63b31aa",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "今週の焦点は24日の植田日銀総裁の講演、利上げ後の発言に注目",
-   "url": "https://www.gaitame.com/media/entry/2026/12/20/070000",
-   "source": "外為どっとコム",
-   "category": "policy",
-   "publishedAt": "2026-12-20T07:00:00+09:00",
-   "id": "f:d2e1aa6804f57e6d",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "サムスン、演算チップの上にメモリを積む「zHBM」を構想",
-   "url": "https://xenospectrum.com/samsung-zhbm-single-gpu-performance-claim/",
-   "source": "XenoSpectrum",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-19T12:00:00+09:00",
-   "id": "f:97564d57574d4a50",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "2次元半導体の側面に電極、3層すべての接続に成功",
-   "url": "https://xenospectrum.com/stacked-semiconductor-edge-contacts/",
-   "source": "XenoSpectrum",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-19T12:00:00+09:00",
-   "id": "f:c2c8be001abe184b",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
-  },
-  {
-   "title": "Googleの数学AI「Cogentic」、数十年来の難問で新たな成果",
-   "url": "https://officechai.com/ai/googles-cogentic-multi-agent-system-uses-gemini-to-crack-decades-old-problems-in-number-theory-game-theory-and-complexity/",
-   "source": "OfficeChai",
-   "category": "ai",
-   "publishedAt": "2026-12-19T06:42:00+09:00",
-   "id": "f:f8631dd3f94e8b60",
-   "collectedAt": "2026-12-21T08:31:28+09:00"
   }
  ]
 }
