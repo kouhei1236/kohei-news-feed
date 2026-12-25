@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-25T21:31:35+09:00",
+ "generatedAt": "2026-12-26T08:32:48+09:00",
  "categories": [
   {
    "key": "top",
@@ -38,8 +38,224 @@
    "icon": "☢️"
   }
  ],
- "count": 198,
+ "count": 232,
  "items": [
+  {
+   "title": "クリスマス停戦の終了直後、ロシアがキーウに弾道ミサイル",
+   "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+   "source": "The Kyiv Independent",
+   "category": "top",
+   "publishedAt": "2026-12-26T07:21:00+09:00",
+   "id": "f:db3dde1ede36a777",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "防衛省、統合作戦司令部向けAI意思決定支援に約290億円",
+   "url": "https://militaryai.ai/japan-funds-179m-ai-command-system-built-on-foreign-technology",
+   "source": "Military AI",
+   "category": "defense",
+   "publishedAt": "2026-12-26T07:19:00+09:00",
+   "id": "f:cb0bb2b8ee94ca26",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "フィンランド大統領、撃墜した物体はロシアの巡航ミサイルの可能性",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261226de97945",
+   "source": "NHK",
+   "category": "top",
+   "publishedAt": "2026-12-26T06:36:00+09:00",
+   "id": "f:0b3330b70f7f7150",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "あすにかけて日本海側中心に大雪のおそれ、交通に警戒",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261226de97921",
+   "source": "NHK",
+   "category": "top",
+   "publishedAt": "2026-12-26T06:31:00+09:00",
+   "id": "f:6d6203381c1860bb",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "暗号資産ETFをNISA成長投資枠から外す税制大綱を閣議決定",
+   "url": "https://coinpost.jp/?p=753902",
+   "source": "CoinPost",
+   "category": "crypto",
+   "publishedAt": "2026-12-26T06:15:00+09:00",
+   "id": "f:0481a21eb471e692",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "UAEの投資家、トランプ家の暗号資産銀行から撤退",
+   "url": "https://crypto-times.jp/news-uae-exits-trump-family-crypto-bank-wlfi-1226/",
+   "source": "CRYPTO TIMES",
+   "category": "crypto",
+   "publishedAt": "2026-12-26T06:00:00+09:00",
+   "id": "f:e0da2fe262500499",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "米の対中半導体規制法案、東京エレクトロンなど日本企業にも影響",
+   "url": "https://diamond.jp/articles/-/406989",
+   "source": "ダイヤモンド・オンライン",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-26T06:00:00+09:00",
+   "id": "f:c0e19b26a182d521",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "高市首相、重要な政府システムの量子対策を2031年までにと指示",
+   "url": "https://coinpost.jp/?p=753897",
+   "source": "CoinPost",
+   "category": "top",
+   "publishedAt": "2026-12-26T05:55:00+09:00",
+   "id": "f:1d4a218cfd5ee5d4",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "来年度予算案、与党は年度内成立目指し野党は内容精査へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97911",
+   "source": "NHK",
+   "category": "policy",
+   "publishedAt": "2026-12-26T05:05:00+09:00",
+   "id": "f:ca3878bc0539dd7b",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "陸自の私的訓練事件、防衛省が可能なものから再発防止策",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97912",
+   "source": "NHK",
+   "category": "defense",
+   "publishedAt": "2026-12-26T05:02:00+09:00",
+   "id": "f:c4f08200c0dfff94",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "2026年の暗号資産12大ニュース、弱気相場やストラテジーのBTC売却など",
+   "url": "https://theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+   "source": "The Block",
+   "category": "crypto",
+   "publishedAt": "2026-12-26T04:00:00+09:00",
+   "id": "f:b3a68d137da6fb1a",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "バイトダンスのAIモデル責任者が辞任、体制変更から数週間",
+   "url": "https://startupfortune.com/bytedance-ai-chief-wu-yonghui-resigns-weeks-after-ceo-takes-over-seed/",
+   "source": "Startup Fortune",
+   "category": "ai",
+   "publishedAt": "2026-12-26T03:16:00+09:00",
+   "id": "f:ce7119ffc9d36578",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "スペインBBVA、顧客がAIエージェントに銀行パスワードを渡すのを禁止",
+   "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
+   "source": "The Next Web",
+   "category": "ai",
+   "publishedAt": "2026-12-26T03:15:00+09:00",
+   "id": "f:210f2f0307d0f4d7",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "中国商務省、米の半導体輸出規制強化法に「断固として対抗」",
+   "url": "https://arabnews.com/world/china-vows-to-retaliate-against-us-chip-export-controls-3017780",
+   "source": "AFP",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-26T03:09:00+09:00",
+   "id": "f:97a10b6ea9970693",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "マイニング企業のAI向け稼働容量が約1.5GWに、CoreWeaveが7割",
+   "url": "https://crypto.news/bitcoin-miners-1-5-gw-ai-capacity-coreweave/",
+   "source": "crypto.news",
+   "category": "crypto",
+   "publishedAt": "2026-12-26T01:59:00+09:00",
+   "id": "f:ec51ef032627a774",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "茂木外相が韓国外相と電話、首脳会談での具体的成果を確認",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97916",
+   "source": "NHK",
+   "category": "top",
+   "publishedAt": "2026-12-26T00:57:00+09:00",
+   "id": "f:0e6abc8c03e0ae99",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "アマゾン、配達員にAIスマートグラスを導入",
+   "url": "https://www.digitaltrends.com/computing/amazon-smart-glasses-for-delivery-agents-are-here/",
+   "source": "Digital Trends",
+   "category": "ai",
+   "publishedAt": "2026-12-26T00:11:00+09:00",
+   "id": "f:bf8cdc4c2063869d",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "英国王がクリスマス演説でAIの熱狂に人間性を見失うなと警告",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+   "source": "The Guardian",
+   "category": "ai",
+   "publishedAt": "2026-12-26T00:10:00+09:00",
+   "id": "f:fe22329a900c5aad",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "OpenAI、個人データがChatGPTのウェブ検索結果にどう影響するか説明",
+   "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "source": "The Decoder",
+   "category": "ai",
+   "publishedAt": "2026-12-25T23:32:00+09:00",
+   "id": "f:305b6cba958ef921",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "コインベース、入金処理の不具合を突かれ会社資金が流出、顧客資産は無事",
+   "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+   "source": "Cointelegraph",
+   "category": "crypto",
+   "publishedAt": "2026-12-25T22:31:00+09:00",
+   "id": "f:67097f57a6b9a897",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "ビットコイン、市場全体の含み損が21日連続",
+   "url": "https://coinpost.jp/?p=753877",
+   "source": "CoinPost",
+   "category": "crypto",
+   "publishedAt": "2026-12-25T22:30:00+09:00",
+   "id": "f:c1c8699bfe400b92",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "在日米軍駐留経費、日本が5年で過去最大1.66兆円の負担に合意",
+   "url": "https://thedefensepost.com/2026/12/25/japan-agrees-to-record-10-25-billion-payment-for-hosting-us-troops/",
+   "source": "The Defense Post",
+   "category": "defense",
+   "publishedAt": "2026-12-25T22:07:00+09:00",
+   "id": "f:2736f7dbdd424a92",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "米陸軍、対ドローン新興CX2と最大1億ドルの契約",
+   "url": "https://thedefensepost.com/2026/12/25/us-army-taps-radio-hunting-startup-cx2-for-100m-drone-defense-buys/",
+   "source": "The Defense Post",
+   "category": "defense",
+   "publishedAt": "2026-12-25T22:07:00+09:00",
+   "id": "f:f64d9afa9b571543",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "ヘイズ氏、ビットコインは最大9万ドルへ反発も冬は続くと予想",
+   "url": "https://coinpost.jp/?p=753808",
+   "source": "CoinPost",
+   "category": "crypto",
+   "publishedAt": "2026-12-25T22:00:00+09:00",
+   "id": "f:2b8785f64d60305e",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
   {
    "title": "ビットコイン、12月9日以来の5万ドル台を回復",
    "url": "https://abc-chain.com/crypto/news/btc-news/bitcoin-reclaims-50000-christmas-20261225/",
@@ -48,6 +264,15 @@
    "publishedAt": "2026-12-25T21:02:00+09:00",
    "id": "f:4ad8d989cca86f87",
    "collectedAt": "2026-12-25T21:31:35+09:00"
+  },
+  {
+   "title": "AIでサイバー攻撃は加速、ただ手口は盗んだ認証情報など従来型",
+   "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+   "source": "CNBC",
+   "category": "ai",
+   "publishedAt": "2026-12-25T21:00:00+09:00",
+   "id": "f:d5444169b69de577",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
   },
   {
    "title": "バングラデシュのルプール原発でロシア人作業員の死亡相次ぐ",
@@ -68,6 +293,33 @@
    "collectedAt": "2026-12-25T21:31:35+09:00"
   },
   {
+   "title": "アマゾン、外部のAIショッピングアシスタントに門戸",
+   "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
+   "source": "Financial Times",
+   "category": "ai",
+   "publishedAt": "2026-12-25T20:00:00+09:00",
+   "id": "f:1581c2f817df76e6",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "韓国税関にAI利用とみられる攻撃、86万人分の情報流出か",
+   "url": "https://jp.investing.com/news/economy-news/article-1799034",
+   "source": "Investing.com",
+   "category": "ai",
+   "publishedAt": "2026-12-25T19:49:00+09:00",
+   "id": "f:d608812225f996cb",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "シンガポール、エヌビディア製品転売疑惑のMegaspeedを犯罪収益で起訴へ",
+   "url": "https://www.techtimes.com/articles/333000/20261225/singapore-charge-nvidia-buyer-megaspeed-over-crime-proceeds-not-chip-exports.htm",
+   "source": "Tech Times",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-25T19:48:00+09:00",
+   "id": "f:da1d372266c65b9b",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
    "title": "ウクライナのクリスマス停戦中にロシアの攻撃で2人死亡、双方が違反を非難",
    "url": "https://www.bostonglobe.com/2026/12/25/world/russia-ukraine-war/",
    "source": "AP",
@@ -75,6 +327,24 @@
    "publishedAt": "2026-12-25T19:30:00+09:00",
    "id": "f:8963758dfd562ff0",
    "collectedAt": "2026-12-25T21:31:35+09:00"
+  },
+  {
+   "title": "再処理工場の完成延期受け、知事が関電の使用済み燃料搬出計画をただす考え",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97807",
+   "source": "NHK",
+   "category": "nuclear",
+   "publishedAt": "2026-12-25T18:50:00+09:00",
+   "id": "f:d3d31b1df22436fc",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
+   "title": "浜岡原発のデータ不正、株主が会見し旧経営陣の責任追及へ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261225de97717",
+   "source": "NHK",
+   "category": "nuclear",
+   "publishedAt": "2026-12-25T18:12:00+09:00",
+   "id": "f:32c0bd175617482a",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
   },
   {
    "title": "浜岡原発のデータ改ざん問題、株主が元取締役の責任追及を請求",
@@ -102,6 +372,15 @@
    "publishedAt": "2026-12-25T17:27:00+09:00",
    "id": "f:b4a88a9dec20bf42",
    "collectedAt": "2026-12-25T21:31:35+09:00"
+  },
+  {
+   "title": "ChatGPTとCodexで効果音やBGM、音声も作れるように",
+   "url": "https://forest.watch.impress.co.jp/docs/news/2168182.html",
+   "source": "窓の杜",
+   "category": "ai",
+   "publishedAt": "2026-12-25T17:26:00+09:00",
+   "id": "f:3dd451b913275aa1",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
   },
   {
    "title": "27年度防衛費、過去最大の12兆7000億円",
@@ -212,6 +491,15 @@
    "collectedAt": "2026-12-25T21:31:35+09:00"
   },
   {
+   "title": "片山財務相、消費税減税の財源10兆円は一括で示さず年度ごとに",
+   "url": "https://mediadogs.jp/2026/12/25/consumption-tax-cut-10-trillion-funding/",
+   "source": "MediaDogs",
+   "category": "policy",
+   "publishedAt": "2026-12-25T12:00:00+09:00",
+   "id": "f:a4605f4e1a8ca517",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
    "title": "中国MiniMax、最新AIモデルを国産チップ設計に活用",
    "url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/",
    "source": "SiliconANGLE",
@@ -273,6 +561,15 @@
    "publishedAt": "2026-12-25T10:38:00+09:00",
    "id": "f:dce52ec6efea886b",
    "collectedAt": "2026-12-25T21:31:35+09:00"
+  },
+  {
+   "title": "ルネサスとアトム、ヒューマノイド向け半導体で協業",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news058.html",
+   "source": "EE Times Japan",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-25T10:30:00+09:00",
+   "id": "f:cc57d1acefb1113a",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
   },
   {
    "title": "楽天モバイル元部長、98億円詐取を初公判で否認",
@@ -347,6 +644,15 @@
    "collectedAt": "2026-12-25T21:31:35+09:00"
   },
   {
+   "title": "imecが北海道大学に日本初の研究拠点、Rapidusとも連携",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html",
+   "source": "MONOist",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-25T08:30:00+09:00",
+   "id": "f:54739adf936b55ce",
+   "collectedAt": "2026-12-26T08:32:48+09:00"
+  },
+  {
    "title": "SKハイニックス、外部のAI・半導体ファンドに約100億ドル拠出へ",
    "url": "https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027",
    "source": "The Next Web",
@@ -401,7 +707,7 @@
    "collectedAt": "2026-12-25T08:32:22+09:00"
   },
   {
-   "title": "日本の原発回帰、再稼働の遅れや人材不足で時間切れの懸念",
+   "title": "日本の原発回帰、目標達成に残された時間は少ない",
    "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
    "source": "OilPrice.com",
    "category": "nuclear",
