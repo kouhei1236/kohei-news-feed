@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-27T08:28:44+09:00",
+ "generatedAt": "2026-12-27T21:29:58+09:00",
  "categories": [
   {
    "key": "top",
@@ -38,8 +38,197 @@
    "icon": "☢️"
   }
  ],
- "count": 174,
+ "count": 201,
  "items": [
+  {
+   "title": "スウェーデンのリングハルス3号機、点検延長で再稼働は30日に",
+   "url": "https://swedenherald.com/article/ringhals-3-restart-delayed-until-december-30-after-extended-maintenance-outage",
+   "source": "Sweden Herald",
+   "category": "nuclear",
+   "publishedAt": "2026-12-27T21:20:00+09:00",
+   "id": "f:79452d610fcd66ae",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "NATO、日本に防衛装備の共同調達条約を打診と報道",
+   "url": "https://thedefensepost.com/2026/12/27/nato-proposes-joint-defense-procurement-treaty-to-japan-report",
+   "source": "The Defense Post",
+   "category": "defense",
+   "publishedAt": "2026-12-27T21:09:00+09:00",
+   "id": "f:ae089a8e8e7add32",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "北海道岩内町の火事、家族5人と連絡取れず焼け跡から4人の遺体",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261227de98430",
+   "source": "NHK",
+   "category": "top",
+   "publishedAt": "2026-12-27T21:00:00+09:00",
+   "id": "f:7e5fa8b453a5c930",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "NHK学園のシステムに不正アクセス、生徒の名前など漏えいの恐れ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261227de98586",
+   "source": "NHK",
+   "category": "top",
+   "publishedAt": "2026-12-27T20:59:00+09:00",
+   "id": "f:6e08e83c2d9e1aa6",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "日本海側の大雪はピーク越え、今季一番の冷え込みで明日も寒い朝に",
+   "url": "https://news.web.nhk/newsweb/na/nd-20261227de98358",
+   "source": "NHK",
+   "category": "top",
+   "publishedAt": "2026-12-27T20:24:00+09:00",
+   "id": "f:8aed0b466efc606d",
+   "collectedAt": "2026-12-27T08:28:44+09:00"
+  },
+  {
+   "title": "宮崎県知事選、東国原英夫氏が16年ぶりに返り咲き",
+   "url": "https://www.tokyo-sports.co.jp/articles/-/414661",
+   "source": "東京スポーツ",
+   "category": "top",
+   "publishedAt": "2026-12-27T20:10:00+09:00",
+   "id": "f:01027ddec2c4f4cf",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "TSMC、パネル型パッケージCoPoSの供給網づくりを進める",
+   "url": "https://www.tokenpost.com/news/technology/82623",
+   "source": "TokenPost",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-27T19:49:00+09:00",
+   "id": "f:8c114f4730d8b4f8",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "イラン、IAEAの査察受け入れに条件",
+   "url": "https://wanaen.com/iran-sets-conditions-for-iaea-inspections",
+   "source": "WANA",
+   "category": "nuclear",
+   "publishedAt": "2026-12-27T17:58:00+09:00",
+   "id": "f:a1144f26195ffaf1",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "中国、マイニング機器の製造を規制対象にする法改正を提案",
+   "url": "https://chaincatcher.com/ja/article/2315689",
+   "source": "ChainCatcher",
+   "category": "crypto",
+   "publishedAt": "2026-12-27T14:35:00+09:00",
+   "id": "f:2bde2e0bd03f3322",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "神戸・垂水区で路線バスがマンションに突っ込み15人けが",
+   "url": "https://news.yahoo.co.jp/articles/685e0f9d3ecc275856fbb84e33cffc0ca446984c",
+   "source": "朝日新聞",
+   "category": "top",
+   "publishedAt": "2026-12-27T13:00:00+09:00",
+   "id": "f:91fd3b74ac5b4921",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "ビットコインの採掘難易度、次回調整で約6%低下の予測",
+   "url": "https://www.tokenpost.com/news/technology/82576",
+   "source": "TokenPost",
+   "category": "crypto",
+   "publishedAt": "2026-12-27T12:42:00+09:00",
+   "id": "f:441681cbfd82fe30",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "シンガポール警察、相次ぐ情報流出にAIツールが使われたと発表",
+   "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches",
+   "source": "AsiaOne",
+   "category": "ai",
+   "publishedAt": "2026-12-27T12:35:00+09:00",
+   "id": "f:15fab62be6f0500e",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "NVIDIA、5系統のオープンAIモデル開発戦略を表明",
+   "url": "https://tek.jp/news/n1170/",
+   "source": "AI Guide-Note",
+   "category": "ai",
+   "publishedAt": "2026-12-27T12:00:00+09:00",
+   "id": "f:c62b95b39abc626f",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "Sakana AI、難読漢字に強い日本語音声AIと評価指標を公開",
+   "url": "https://tek.jp/news/n1166/",
+   "source": "AI Guide-Note",
+   "category": "ai",
+   "publishedAt": "2026-12-27T12:00:00+09:00",
+   "id": "f:cedcbabf9032fc9e",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "Fender、ECサイトのAIエージェント向け直販誘導文を撤回",
+   "url": "https://tek.jp/news/n1168/",
+   "source": "AI Guide-Note",
+   "category": "ai",
+   "publishedAt": "2026-12-27T12:00:00+09:00",
+   "id": "f:140846f5ad4c3bf5",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "SKハイニックス、8層のHBM4Eを前倒しで量産開始",
+   "url": "https://www.koreaherald.com/article/10980844",
+   "source": "The Korea Herald",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-27T11:33:00+09:00",
+   "id": "f:32165cb0beaba86b",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "ビットコイン、暗号解読の懸念が後退し800万円台に回復",
+   "url": "https://coinpost.jp/?p=753858",
+   "source": "CoinPost",
+   "category": "crypto",
+   "publishedAt": "2026-12-27T11:30:00+09:00",
+   "id": "f:9de0bc42f6bebd42",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "米国の原子力回帰は小型化へ、マイクロ炉MARVELの臨界を受けた論評（SMR）",
+   "url": "https://redstate.com/wardclark/2026/12/26/americas-nuclear-renaissance-is-getting-smaller-in-a-very-big-way-n2210924",
+   "source": "RedState",
+   "category": "nuclear",
+   "publishedAt": "2026-12-27T11:23:00+09:00",
+   "id": "f:5d98523bca1c9585",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "米ビットコイン現物ETF、初の年間純流出の見通し",
+   "url": "https://cryptonews.com/jp/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026",
+   "source": "Cryptonews",
+   "category": "crypto",
+   "publishedAt": "2026-12-27T09:41:00+09:00",
+   "id": "f:5f008fc5c4d88606",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "イスラエル軍、ベイルート南方でヒズボラ軍事部門トップを殺害",
+   "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
+   "source": "ABC News (Australia)",
+   "category": "top",
+   "publishedAt": "2026-12-27T09:38:00+09:00",
+   "id": "f:ad3835fe4a2c541f",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "ポルトガル、エンブラエルの工場に出資しスーパーツカノを欧州で組み立て",
+   "url": "https://defence-industry.eu/super-tucanos-to-be-assembled-in-europe-as-portugal-commits-up-to-e20-million-to-embraer-plant-in-beja/",
+   "source": "Defence Industry Europe",
+   "category": "defense",
+   "publishedAt": "2026-12-27T07:30:00+09:00",
+   "id": "f:b1333fd0da12c10a",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
   {
    "title": "強烈寒波で東京都心が今シーズン初の冬日",
    "url": "https://news.ksb.co.jp/ann/article/17167652",
@@ -86,15 +275,6 @@
    "collectedAt": "2026-12-27T08:28:44+09:00"
   },
   {
-   "title": "東・西日本の日本海側で大雪のおそれ、交通への影響に警戒",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261227de98358",
-   "source": "NHK",
-   "category": "top",
-   "publishedAt": "2026-12-27T06:03:00+09:00",
-   "id": "f:8aed0b466efc606d",
-   "collectedAt": "2026-12-27T08:28:44+09:00"
-  },
-  {
    "title": "名古屋の連続強盗、「1億円以上持参を」のやりとりが判明",
    "url": "https://news.web.nhk/newsweb/na/nd-20261227de98338",
    "source": "NHK",
@@ -131,6 +311,24 @@
    "collectedAt": "2026-12-27T08:28:44+09:00"
   },
   {
+   "title": "日銀利上げ、37年ぶりの年3回という急ピッチに（1年の振り返り）",
+   "url": "https://ryukyushimpo.jp/economics/entry-5653678.html",
+   "source": "琉球新報",
+   "category": "policy",
+   "publishedAt": "2026-12-27T05:00:00+09:00",
+   "id": "f:1fbba82d8b5cebe6",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
+   "title": "韓国、初の原子力潜水艦の建造に着手、ウランは米国頼み",
+   "url": "https://defence-industry.eu/south-korea-says-it-has-begun-building-first-nuclear-powered-submarine-but-still-needs-u-s-uranium/",
+   "source": "Defence Industry Europe",
+   "category": "defense",
+   "publishedAt": "2026-12-27T04:24:00+09:00",
+   "id": "f:e4c171f49b20b9ae",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
    "title": "AIチャットボット、利用者に押し返されると安全な医療助言を撤回する傾向と研究",
    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
    "source": "TechCrunch",
@@ -138,6 +336,15 @@
    "publishedAt": "2026-12-27T03:20:00+09:00",
    "id": "f:a2c63a5590a1aa25",
    "collectedAt": "2026-12-27T08:28:44+09:00"
+  },
+  {
+   "title": "欧米6か国の世論調査、多数がAI企業を信用していない",
+   "url": "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation",
+   "source": "The Next Web",
+   "category": "ai",
+   "publishedAt": "2026-12-26T22:55:00+09:00",
+   "id": "f:34764844eac4b438",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
   },
   {
    "title": "イラク首相、管理外の武器を半年以内になくすと表明",
@@ -194,7 +401,7 @@
    "collectedAt": "2026-12-26T21:31:29+09:00"
   },
   {
-   "title": "ハッシュレートが1ZH/s割れ、マイニングの採算悪化とAI転換進む",
+   "title": "ハッシュレートが1ZH/s割れ、マイニングの採算が悪化",
    "url": "https://en.cryptonomist.ch/2026/12/26/bitcoin-mining-profitability/",
    "source": "The Cryptonomist",
    "category": "crypto",
@@ -210,6 +417,15 @@
    "publishedAt": "2026-12-26T19:30:00+09:00",
    "id": "f:741cea7879e19b88",
    "collectedAt": "2026-12-26T21:31:29+09:00"
+  },
+  {
+   "title": "患者が反論するとAIの医療助言が危険な方向に崩れるとの研究",
+   "url": "https://www.theweek.in/news/health/2026/12/26/why-your-ai-doctor-may-be-giving-you-dangerous-medical-advice.html",
+   "source": "The Week (India)",
+   "category": "ai",
+   "publishedAt": "2026-12-26T19:20:00+09:00",
+   "id": "f:d06692fb64943c19",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
   },
   {
    "title": "日本海側で27日にかけ大雪、積雪さらに増えるおそれ",
@@ -275,6 +491,15 @@
    "collectedAt": "2026-12-26T21:31:29+09:00"
   },
   {
+   "title": "Qwenモデルのニューロンを97%削っても推論の核は残ると研究者",
+   "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+   "source": "The Decoder",
+   "category": "ai",
+   "publishedAt": "2026-12-26T17:00:00+09:00",
+   "id": "f:a602584d0a15996a",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
    "title": "量子攻撃リスクのあるビットコイン、27%が289アドレスに集中",
    "url": "https://coinpost.jp/?p=753923",
    "source": "CoinPost",
@@ -311,6 +536,15 @@
    "collectedAt": "2026-12-26T21:31:29+09:00"
   },
   {
+   "title": "中国、海外製の半導体製造装置へレアアース規制拡大を検討か",
+   "url": "https://www.zaikei.co.jp/article/20261226/884528.html",
+   "source": "財経新聞",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-26T14:34:00+09:00",
+   "id": "f:346190b0383172af",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
+  },
+  {
    "title": "スペインのアルマラス原発、2026年は規制当局に7件の事象報告",
    "url": "https://www.todoalicante.es/english/almaraz-nuclear-power-plant-20261226061233-nt.html",
    "source": "Todo Alicante",
@@ -318,6 +552,15 @@
    "publishedAt": "2026-12-26T14:12:00+09:00",
    "id": "f:54ff517286eb46b5",
    "collectedAt": "2026-12-27T08:28:44+09:00"
+  },
+  {
+   "title": "中国、米国の半導体輸出規制強化に報復を表明",
+   "url": "https://www.afpbb.com/articles/-/3669252",
+   "source": "AFPBB News",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-26T12:34:00+09:00",
+   "id": "f:a8d028c21ea6c634",
+   "collectedAt": "2026-12-27T21:29:58+09:00"
   },
   {
    "title": "暗号資産上位100銘柄、1年で上昇はわずか12銘柄",
