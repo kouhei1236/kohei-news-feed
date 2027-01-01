@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T21:26:32+09:00",
+ "generatedAt": "2027-01-02T08:27:20+09:00",
  "categories": [
   {
    "key": "top",
@@ -38,8 +38,134 @@
    "icon": "☢️"
   }
  ],
- "count": 129,
+ "count": 124,
  "items": [
+  {
+   "title": "北海道で3日にかけ暴風雪、数年に一度の猛吹雪のおそれ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20270102de00223",
+   "source": "NHK",
+   "category": "top",
+   "publishedAt": "2027-01-02T08:02:00+09:00",
+   "id": "f:29fb02a08e9aea65",
+   "collectedAt": "2027-01-02T08:27:20+09:00"
+  },
+  {
+   "title": "米国とイスラエルがイラン空爆を再開、テヘランやマシュハドで爆発",
+   "url": "https://www.geo.tv/latest/697386-us-israel-launch-fresh-strikes-on-iran-as-explosions-rock-tehran-mashhad",
+   "source": "Geo News",
+   "category": "top",
+   "publishedAt": "2027-01-02T07:54:00+09:00",
+   "id": "f:1443fbacf489bd72",
+   "collectedAt": "2027-01-02T08:27:20+09:00"
+  },
+  {
+   "title": "ビットコインが2027年初日に下落し4万7000ドル台、利上げ観測が重荷",
+   "url": "https://jp.investing.com/news/cryptocurrency-news/article-1801630",
+   "source": "Investing.com",
+   "category": "crypto",
+   "publishedAt": "2027-01-02T07:45:00+09:00",
+   "id": "f:fde98b5289306cd8",
+   "collectedAt": "2027-01-02T08:27:20+09:00"
+  },
+  {
+   "title": "米スタートアップの2026年調達額が過去最高の6185億ドル、AIが約8割",
+   "url": "https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook",
+   "source": "The Next Web",
+   "category": "ai",
+   "publishedAt": "2027-01-02T07:29:00+09:00",
+   "id": "f:e3e6f0be973ef9c3",
+   "collectedAt": "2027-01-02T08:27:20+09:00"
+  },
+  {
+   "title": "ロシアとウクライナの新年停戦が終了、双方が数千件の違反を主張",
+   "url": "https://uk.news.yahoo.com/russia-ukraine-accuse-other-violations-215901271.html",
+   "source": "France 24",
+   "category": "top",
+   "publishedAt": "2027-01-02T06:59:00+09:00",
+   "id": "f:5db8ec8144c2ef18",
+   "collectedAt": "2027-01-02T08:27:20+09:00"
+  },
+  {
+   "title": "強い冬型で空の便が一部欠航、東北・山形・秋田新幹線も遅れや運休のおそれ",
+   "url": "https://news.web.nhk/newsweb/na/nd-20270102de00222",
+   "source": "NHK",
+   "category": "top",
+   "publishedAt": "2027-01-02T06:55:00+09:00",
+   "id": "f:c770e686831e7df4",
+   "collectedAt": "2027-01-02T08:27:20+09:00"
+  },
+  {
+   "title": "AI悪用とみられるハッキングで米5州が非常事態、カナダでは現金引き出しが殺到",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008919914",
+   "source": "SBS",
+   "category": "top",
+   "publishedAt": "2027-01-02T06:20:00+09:00",
+   "id": "f:6b9f084342c9d842",
+   "collectedAt": "2027-01-02T08:27:20+09:00"
+  },
+  {
+   "title": "CryptoQuant、2027年のビットコイン高値を最大9万9000ドルと試算",
+   "url": "https://coinpost.jp/?p=754078",
+   "source": "CoinPost",
+   "category": "crypto",
+   "publishedAt": "2027-01-02T06:20:00+09:00",
+   "id": "f:9111cd7065708b0b",
+   "collectedAt": "2027-01-02T08:27:20+09:00"
+  },
+  {
+   "title": "アマゾンがVistra原発から電力購入、X-energyのSMR計画も支援",
+   "url": "https://neutronbytes.com/2027/01/01/x-energy-amazon-vistra-in-3-way-1-gwe-nuclear-power-deal/",
+   "source": "Neutron Bytes",
+   "category": "nuclear",
+   "publishedAt": "2027-01-02T06:19:00+09:00",
+   "id": "f:6992ecd409323519",
+   "collectedAt": "2027-01-02T08:27:20+09:00"
+  },
+  {
+   "title": "トランプ大統領が新年メッセージ、「圧倒的な超大国」の地位固めを表明",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008919907",
+   "source": "SBS",
+   "category": "top",
+   "publishedAt": "2027-01-02T06:00:00+09:00",
+   "id": "f:9a52ce757bdafb42",
+   "collectedAt": "2027-01-02T08:27:20+09:00"
+  },
+  {
+   "title": "エヌビディアが無料の高性能AIモデルでOpenAIやAnthropicに対抗する可能性",
+   "url": "https://www.fxleaders.com/news/2027/01/01/nvidias-free-ai-models-could-challenge-openai-and-anthropic-as-chip-sales-take-priority-in-2027/",
+   "source": "FX Leaders",
+   "category": "ai",
+   "publishedAt": "2027-01-02T05:55:00+09:00",
+   "id": "f:c2a5f8fa153d5756",
+   "collectedAt": "2027-01-02T08:27:20+09:00"
+  },
+  {
+   "title": "2009〜10年に採掘された約1万5400BTCが初めて移動",
+   "url": "https://crypto.news/satoshi-era-bitcoin-miner-714m-craig-wright/",
+   "source": "crypto.news",
+   "category": "crypto",
+   "publishedAt": "2027-01-02T03:59:00+09:00",
+   "id": "f:7bdd5b411e7eb873",
+   "collectedAt": "2027-01-02T08:27:20+09:00"
+  },
+  {
+   "title": "ビットコインの採掘難易度が2026年に初の年間低下、マイナーのAI転換が進む",
+   "url": "https://cointelegraph.com/news/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry",
+   "source": "Cointelegraph",
+   "category": "crypto",
+   "publishedAt": "2027-01-02T01:14:00+09:00",
+   "id": "f:68f529d9201ee6fd",
+   "collectedAt": "2027-01-02T08:27:20+09:00"
+  },
+  {
+   "title": "インド、タタのアッサム半導体後工程工場を2027年前半に稼働へ",
+   "url": "https://businesstoday.in/india/story/bullet-train-and-semiconductor-plant-ashwini-vaishnaw-maps-out-indias-2027-goals-576775-2027-01-01",
+   "source": "Business Today",
+   "category": "semiconductor",
+   "publishedAt": "2027-01-01T21:49:00+09:00",
+   "id": "f:f7eb6c1f017010b4",
+   "collectedAt": "2027-01-02T08:27:20+09:00"
+  },
   {
    "title": "米議会の半導体規制はまだ序の口、新議会でさらに強化の見方",
    "url": "https://reason.com/2027/01/01/congress-chip-crackdown-is-just-getting-started/",
@@ -48,6 +174,15 @@
    "publishedAt": "2027-01-01T20:30:00+09:00",
    "id": "f:4d8df5ad2d2485bd",
    "collectedAt": "2027-01-01T21:26:32+09:00"
+  },
+  {
+   "title": "ウクライナの2026年ドローン契約が前年の2倍超、迎撃ドローンは5倍に",
+   "url": "https://defence-industry.eu/ukraine-says-drone-contracting-more-than-doubled-in-2026-with-interceptor-numbers-up-fivefold/",
+   "source": "Defence Industry Europe",
+   "category": "defense",
+   "publishedAt": "2027-01-01T19:47:00+09:00",
+   "id": "f:83d47ae481b8cfba",
+   "collectedAt": "2027-01-02T08:27:20+09:00"
   },
   {
    "title": "サムスン・SK、27年は最高益予想も28年見通しは下方修正相次ぐ",
@@ -993,186 +1128,6 @@
    "publishedAt": "2026-12-29T20:12:00+09:00",
    "id": "f:c3edf3eccebcb24f",
    "collectedAt": "2026-12-30T08:28:19+09:00"
-  },
-  {
-   "title": "米国防総省、中国メモリー大手CXMTを中国軍関連企業リストから除外",
-   "url": "https://www.tribuneindia.com/news/chinese-semiconductor-industry/us-removes-chinese-chipmaker-cxmt-from-pentagons-list-of-chinese-military-companies",
-   "source": "The Tribune (ANI)",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-29T19:47:00+09:00",
-   "id": "f:fd12d2246069c14a",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "北海道岩内町の住宅火災、死者5人に",
-   "url": "https://kumanichi.com/articles/2074152",
-   "source": "共同通信",
-   "category": "top",
-   "publishedAt": "2026-12-29T18:09:00+09:00",
-   "id": "f:0f44ef54f4d49e4b",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "カザフスタン、国の暗号資産準備を増やすビットコイン採掘事業を開始",
-   "url": "https://crypto.news/kazakhstan-bitcoin-mining-national-crypto-reserve/",
-   "source": "crypto.news",
-   "category": "crypto",
-   "publishedAt": "2026-12-29T18:02:00+09:00",
-   "id": "f:1c8a609a949e1dad",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "メタプラネット、ビットコイン還元カードを提供へ",
-   "url": "https://coinpost.jp/?p=754038",
-   "source": "CoinPost",
-   "category": "crypto",
-   "publishedAt": "2026-12-29T18:00:00+09:00",
-   "id": "f:204468cd5e7d6671",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "バングラデシュのルプール原発、運転開始の遅れと費用膨張",
-   "url": "https://www.socialnews.xyz/2026/12/29/why-bangladeshs-nuclear-power-plant-has-turned-out-to-be-a-costly-failure",
-   "source": "IANS",
-   "category": "nuclear",
-   "publishedAt": "2026-12-29T17:54:00+09:00",
-   "id": "f:ef54f35b4337c12d",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "年明けに警報級の大雪のおそれ　強い冬型の気圧配置",
-   "url": "https://kumanichi.com/articles/2074113",
-   "source": "共同通信",
-   "category": "top",
-   "publishedAt": "2026-12-29T16:42:00+09:00",
-   "id": "f:fb90f459989cddca",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "ChatGPTとCodexの利用上限、29日に再び無料リセットへ",
-   "url": "https://www.notebookcheck.net/ChatGPT-limits-set-to-reset-again-Don-t-waste-a-saved-one.1490896.0.html",
-   "source": "Notebookcheck",
-   "category": "ai",
-   "publishedAt": "2026-12-29T16:42:00+09:00",
-   "id": "f:f056e7d53de5a98d",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "トルコ初のアックユ原発1号機、ロシアが物理的起動を開始",
-   "url": "https://ukrmedia.news/en/world/rosatom-starts-physical-startup-akkuyu-npp-turkey/",
-   "source": "UkrMedia News",
-   "category": "nuclear",
-   "publishedAt": "2026-12-29T16:33:00+09:00",
-   "id": "f:b52937a3d532ccfe",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "テンセント、出資先の燧原科技（Enflame）からAIチップを11カ月で3.2億ドル購入",
-   "url": "https://analyticsindiamag.com/ai-news/tencents-enflame-chip-orders-surge-to-322-mn-as-china-turns-to-self-reliance",
-   "source": "Analytics India Magazine",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-29T16:13:00+09:00",
-   "id": "f:d2f65f3889a0cb5b",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "ビットコインETF、初の年間純流出へ　13.3万BTC",
-   "url": "https://coinpost.jp/?p=754015",
-   "source": "CoinPost",
-   "category": "crypto",
-   "publishedAt": "2026-12-29T15:30:00+09:00",
-   "id": "f:a2d31fca58fc3984",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "陸自3尉死亡事件、私的「訓練」で「むちで50回以上殴打」と供述",
-   "url": "https://kumanichi.com/articles/2074074",
-   "source": "共同通信",
-   "category": "top",
-   "publishedAt": "2026-12-29T15:15:00+09:00",
-   "id": "f:4b6ed72e18a04182",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "元研究者7人、OpenAIとAnthropicが安全審査を弱めたと証言　州司法長官の訴訟で",
-   "url": "https://www.claimsjournal.com/news/national/2026/12/29/342039.htm",
-   "source": "Claims Journal",
-   "category": "ai",
-   "publishedAt": "2026-12-29T15:00:00+09:00",
-   "id": "f:5fbf6d56a35b01bf",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "TSMC、2027年1〜3月に先端プロセスを5〜10%値上げか",
-   "url": "https://www.trendforce.com/news/2026/12/29/news-tsmc-reportedly-eyes-5-10-advanced-node-price-hikes-in-1q27-what-to-watch-at-january-earnings-call",
-   "source": "TrendForce",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-29T12:00:00+09:00",
-   "id": "f:c88387b6f0ba0598",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "中国Moore Threads、新GPU「S6000」発表　10万基規模のクラスターを視野",
-   "url": "https://www.trendforce.com/news/2026/12/29/news-moore-threads-unveils-s6000-eyes-100k-gpu-clusters-as-ceo-highlights-7x-u-s-china-ai-compute-gap",
-   "source": "TrendForce",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-29T12:00:00+09:00",
-   "id": "f:3d4cd47b490824ca",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "中国・珠海で150億元の先端パッケージング計画",
-   "url": "https://www.trendforce.com/news/2026/12/29/news-advanced-packaging-project-with-rmb-15-billion-planned-in-zhuhai-of-chinas-guangdong-province",
-   "source": "TrendForce",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-29T12:00:00+09:00",
-   "id": "f:e863295510fb6d17",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "国連安保理、米国のキューバ攻撃で29日に緊急会合　ロシア・中国が要請",
-   "url": "https://www.afpbb.com/articles/-/3669471",
-   "source": "AFPBB News",
-   "category": "top",
-   "publishedAt": "2026-12-29T10:54:00+09:00",
-   "id": "f:20a9dcf020c9ea54",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "JR予讃線で列車と車が踏切で衝突",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261229de99179",
-   "source": "NHK",
-   "category": "top",
-   "publishedAt": "2026-12-29T10:44:00+09:00",
-   "id": "f:4407101de48af291",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "ストラテジー、今週はビットコイン購入なし　STRC買い戻しに2.4億ドル",
-   "url": "https://cryptonews.com/jp/news/strategy-no-bitcoin-purchases-strc-buyback/",
-   "source": "Cryptonews Japan",
-   "category": "crypto",
-   "publishedAt": "2026-12-29T09:41:00+09:00",
-   "id": "f:95e5b43046890975",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "プーチン氏、フィンランドへの巡航ミサイル侵入を認める　謝罪は異例",
-   "url": "https://www.afpbb.com/articles/-/3669466",
-   "source": "AFPBB News",
-   "category": "top",
-   "publishedAt": "2026-12-29T09:34:00+09:00",
-   "id": "f:1473c92cc9bfb3ec",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
-  },
-  {
-   "title": "韓国金融委、耐量子暗号への移行計画を発表　仮想通貨業者は27年10〜12月から",
-   "url": "https://coinpost.jp/?p=753984",
-   "source": "CoinPost",
-   "category": "crypto",
-   "publishedAt": "2026-12-29T09:04:00+09:00",
-   "id": "f:e4f592e4c8fcccaa",
-   "collectedAt": "2026-12-29T21:28:35+09:00"
   },
   {
    "title": "Claudeデスクトップアプリ、同意なくシステム情報を収集 批判受け削除",
