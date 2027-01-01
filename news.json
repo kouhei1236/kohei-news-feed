@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2027-01-01T08:26:35+09:00",
+ "generatedAt": "2027-01-01T21:26:32+09:00",
  "categories": [
   {
    "key": "top",
@@ -38,8 +38,125 @@
    "icon": "☢️"
   }
  ],
- "count": 138,
+ "count": 129,
  "items": [
+  {
+   "title": "米議会の半導体規制はまだ序の口、新議会でさらに強化の見方",
+   "url": "https://reason.com/2027/01/01/congress-chip-crackdown-is-just-getting-started/",
+   "source": "Reason",
+   "category": "semiconductor",
+   "publishedAt": "2027-01-01T20:30:00+09:00",
+   "id": "f:4d8df5ad2d2485bd",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
+  },
+  {
+   "title": "サムスン・SK、27年は最高益予想も28年見通しは下方修正相次ぐ",
+   "url": "https://www.kedglobal.com/korean-chipmakers/newsView/ked202612310004",
+   "source": "KED Global",
+   "category": "semiconductor",
+   "publishedAt": "2027-01-01T18:39:00+09:00",
+   "id": "f:2f9fa91be5e4ec58",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
+  },
+  {
+   "title": "ビットコイン、元日に5万ドル割れ　米利上げ観測が重荷",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-pinned-below-50k-2027-092226352.html",
+   "source": "Investing.com",
+   "category": "crypto",
+   "publishedAt": "2027-01-01T18:22:00+09:00",
+   "id": "f:07939f1edcd77c46",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
+  },
+  {
+   "title": "インドとパキスタン、核施設と受刑者のリストを36年連続で交換",
+   "url": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo",
+   "source": "Dawn",
+   "category": "defense",
+   "publishedAt": "2027-01-01T18:12:00+09:00",
+   "id": "f:049a02cc022bbe35",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
+  },
+  {
+   "title": "バングラデシュ初のルプール原発、175時間連続送電の試験を完了",
+   "url": "https://thebangladeshtoday.com/bangladesh/2027/01/01/41222",
+   "source": "The Bangladesh Today",
+   "category": "nuclear",
+   "publishedAt": "2027-01-01T16:57:00+09:00",
+   "id": "f:80667b0d38aeef72",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
+  },
+  {
+   "title": "ロシアとウクライナ、新年停戦入りで捕虜700人を交換",
+   "url": "https://english.alarabiya.net/News/world/2027/01/01/russia-ukraine-begin-twoday-new-year-ceasefire-exchange-700-prisoners",
+   "source": "Al Arabiya",
+   "category": "top",
+   "publishedAt": "2027-01-01T16:01:00+09:00",
+   "id": "f:5692dafae4ab8b2b",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
+  },
+  {
+   "title": "首里城で「新春の宴」、荒天で一部中止",
+   "url": "https://www.tokyo-np.co.jp/article/538541",
+   "source": "東京新聞",
+   "category": "top",
+   "publishedAt": "2027-01-01T15:30:00+09:00",
+   "id": "f:a19da613695f6900",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
+  },
+  {
+   "title": "広島・福山で元日参拝中に神社の木が倒れ、子どもら3人搬送",
+   "url": "https://www.tokyo-np.co.jp/article/538534",
+   "source": "東京新聞",
+   "category": "top",
+   "publishedAt": "2027-01-01T15:00:00+09:00",
+   "id": "f:cdeaee9ebf0635d3",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
+  },
+  {
+   "title": "ビットコイン下落、イラン情勢で金利上昇しロング9000万ドル清算",
+   "url": "https://crypto.news/why-bitcoin-price-down-today-january-1/",
+   "source": "crypto.news",
+   "category": "crypto",
+   "publishedAt": "2027-01-01T14:51:00+09:00",
+   "id": "f:9ff989030b1efcd1",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
+  },
+  {
+   "title": "IAEA事務局長、ザポリージャ原発が1日に2回外部電源を失ったと警告",
+   "url": "https://sputnikglobe.com/20270101/two-zaporozhye-plant-outages-in-one-day-highlight-fragility-of-critical-power-grid--grossi-1125336597.html",
+   "source": "Sputnik",
+   "category": "nuclear",
+   "publishedAt": "2027-01-01T12:42:00+09:00",
+   "id": "f:847c260ac1112e7e",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
+  },
+  {
+   "title": "ビットコイン、史上初の2年連続下落　正月相場は買い戻しに期待",
+   "url": "https://coinpost.jp/?p=753899",
+   "source": "CoinPost",
+   "category": "crypto",
+   "publishedAt": "2027-01-01T12:15:00+09:00",
+   "id": "f:4f81747ce3934bca",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
+  },
+  {
+   "title": "2027年の半導体業界、7つの注目点（メモリ不足・ラピダス量産など）",
+   "url": "https://eetimes.itmedia.co.jp/ee/articles/2701/01/news004.html",
+   "source": "EE Times Japan",
+   "category": "semiconductor",
+   "publishedAt": "2027-01-01T11:00:00+09:00",
+   "id": "f:044f3b4fe260c23c",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
+  },
+  {
+   "title": "トランプ氏「イラン攻撃は差し迫っていない」、イランは「戦争の用意ある」",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+   "source": "Al Jazeera",
+   "category": "top",
+   "publishedAt": "2027-01-01T09:16:00+09:00",
+   "id": "f:45473ae1d4d647dd",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
+  },
   {
    "title": "東海・北陸で強い冬型の大雪、強風や交通への影響に注意",
    "url": "https://news.web.nhk/newsweb/na/nd-20270101de99845",
@@ -48,6 +165,24 @@
    "publishedAt": "2027-01-01T07:30:00+09:00",
    "id": "f:5c23c176c41c8e10",
    "collectedAt": "2027-01-01T08:26:35+09:00"
+  },
+  {
+   "title": "Anthropic、2027年はサイバー対策を最優先に　他社AI開発環境への攻撃受け",
+   "url": "https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches",
+   "source": "SiliconANGLE",
+   "category": "ai",
+   "publishedAt": "2027-01-01T06:09:00+09:00",
+   "id": "f:23781cd9c8f2a2e6",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
+  },
+  {
+   "title": "元日は日本海側中心に大荒れ、大雪と猛ふぶきに警戒",
+   "url": "https://topics.smt.docomo.ne.jp/article/tenkijp/nation/tenkijp-41852",
+   "source": "tenki.jp",
+   "category": "top",
+   "publishedAt": "2027-01-01T06:00:00+09:00",
+   "id": "f:a51cd760245d9754",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
   },
   {
    "title": "ロシアとウクライナの年末年始停戦続く、双方が違反を主張",
@@ -68,6 +203,15 @@
    "collectedAt": "2027-01-01T08:26:35+09:00"
   },
   {
+   "title": "米国防総省報告が中国の台湾侵攻演習を指摘、フィリピンに警戒感",
+   "url": "https://tribune.net.ph/2026/12/31/pentagon-flags-chinas-taiwan-invasion-drills-winds-of-war-gathering",
+   "source": "Daily Tribune",
+   "category": "defense",
+   "publishedAt": "2027-01-01T03:03:00+09:00",
+   "id": "f:01bcda06c63ea05e",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
+  },
+  {
    "title": "世界原子力協会トップが2027年の注目点、中国初のSMR送電開始も",
    "url": "https://world-nuclear-news.org/articles/in-quotes-what-to-watch-out-for-in-2027",
    "source": "World Nuclear News",
@@ -86,6 +230,15 @@
    "collectedAt": "2027-01-01T08:26:35+09:00"
   },
   {
+   "title": "高市首相が年頭所感、「確かな実り」目指し物価高対策と積極財政",
+   "url": "https://www.jiji.com/jc/article?k=2027010100009",
+   "source": "時事通信",
+   "category": "policy",
+   "publishedAt": "2027-01-01T00:00:00+09:00",
+   "id": "f:a4d5d41697694e16",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
+  },
+  {
    "title": "ビットコインが一時5万1700ドル超に回復、それでも年間約42%安のペース",
    "url": "https://en.cryptonomist.ch/2026/12/31/bitcoin-recovery/",
    "source": "The Cryptonomist",
@@ -93,6 +246,15 @@
    "publishedAt": "2026-12-31T23:48:00+09:00",
    "id": "f:cf49690946786e1c",
    "collectedAt": "2027-01-01T08:26:35+09:00"
+  },
+  {
+   "title": "米のAI半導体輸出規制法が1月1日発効、対中販売に許可制",
+   "url": "https://chipdispatch.com/articles/nvidia-s-china-ai-chip-curbs-harden-into-federal-law",
+   "source": "Chip Dispatch",
+   "category": "semiconductor",
+   "publishedAt": "2026-12-31T22:29:00+09:00",
+   "id": "f:08bf4161a0482da6",
+   "collectedAt": "2027-01-01T21:26:32+09:00"
   },
   {
    "title": "習近平氏が新年あいさつ、台湾の人々に「統一」への参加呼びかけ",
@@ -1013,69 +1175,6 @@
    "collectedAt": "2026-12-29T21:28:35+09:00"
   },
   {
-   "title": "小泉防衛相、年末の訓示で隊員の訓練中の死亡に「深く反省」",
-   "url": "https://8and.jp/2026/12/29/%E5%B0%8F%E6%B3%89%E9%98%B2%E8%A1%9B%E7%9B%B8%E3%80%81%E9%98%B2%E8%A1%9B%E7%9C%81%E5%85%AC%E5%BC%8Fx%E3%81%AB%E5%B9%B4%E6%9C%AB%E3%81%AE%E8%A8%93%E7%A4%BA%E3%82%92%E6%8A%95%E7%A8%BF%E3%81%97%E3%80%8C/",
-   "source": "8and",
-   "category": "defense",
-   "publishedAt": "2026-12-29T08:14:00+09:00",
-   "id": "f:668db5ca609047af",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "BTCとETHが下落、キューバ攻撃と米中摩擦でリスク回避",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/crypto-market-today-dec-28-bitcoin-and-ethereum-slide-as-u-s-strikes-on-cuba-heighten-geopolitical-tensions-further/",
-   "source": "The Motley Fool",
-   "category": "crypto",
-   "publishedAt": "2026-12-29T07:26:00+09:00",
-   "id": "f:bc88ed8e32275ebb",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "OpenAIとAnthropicの研究者、安全対策が後回しにされたと法廷で証言",
-   "url": "https://pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic",
-   "source": "PYMNTS",
-   "category": "ai",
-   "publishedAt": "2026-12-29T06:42:00+09:00",
-   "id": "f:11194fbba61b78da",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "戦争でビットコインはなぜ売られるか、過去4つの衝突をオンチェーンで検証",
-   "url": "https://www.nadanews.com/398694/",
-   "source": "NADA NEWS",
-   "category": "crypto",
-   "publishedAt": "2026-12-29T06:00:00+09:00",
-   "id": "f:7380827e2e102d19",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "米が「直接の脅威」と攻撃を正当化、キューバは国交断絶を表明",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261229de99152",
-   "source": "NHK",
-   "category": "top",
-   "publishedAt": "2026-12-29T05:09:00+09:00",
-   "id": "f:da48b8586a5ad3f2",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "ビットコインは4万8500ドル近辺、暗号資産関連株は本体より大きく下落",
-   "url": "https://finance.biggo.jp/news/6717be0c-c19f-4d18-8dc7-b1b3035b9748",
-   "source": "BigGo ファイナンス",
-   "category": "crypto",
-   "publishedAt": "2026-12-29T04:05:00+09:00",
-   "id": "f:20c2812a9ca3c7d4",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "米北東部に暴風雨、航空便780便以上が欠航",
-   "url": "https://fx.minkabu.jp/news/388250",
-   "source": "みんかぶ",
-   "category": "top",
-   "publishedAt": "2026-12-29T02:02:00+09:00",
-   "id": "f:10b9379ea67dc52c",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
    "title": "Claudeデスクトップアプリ、同意なくシステム情報を収集 批判受け削除",
    "url": "https://www.watch.impress.co.jp/docs/news/2168731.html",
    "source": "Impress Watch",
@@ -1101,186 +1200,6 @@
    "publishedAt": "2026-12-29T00:00:00+09:00",
    "id": "f:f65dae371875029d",
    "collectedAt": "2026-12-30T08:28:19+09:00"
-  },
-  {
-   "title": "外務省、キューバへの渡航延期も含め再検討を呼びかけ",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261228de99130",
-   "source": "NHK",
-   "category": "top",
-   "publishedAt": "2026-12-28T23:46:00+09:00",
-   "id": "f:f8747e4748e0e902",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "ドル円が163円をうかがう、キューバ攻撃で有事のドル買い",
-   "url": "https://fx.minkabu.jp/news/388246",
-   "source": "みんかぶ",
-   "category": "top",
-   "publishedAt": "2026-12-28T23:34:00+09:00",
-   "id": "f:970e97c10231f835",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "国連安保理、29日にキューバ問題で緊急会合へ",
-   "url": "https://tass.com/world/2242491",
-   "source": "TASS",
-   "category": "top",
-   "publishedAt": "2026-12-28T23:00:00+09:00",
-   "id": "f:2c3e86ceece9751a",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "能登半島地震からまもなく3年、被災地の現在",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261228de99110",
-   "source": "NHK",
-   "category": "top",
-   "publishedAt": "2026-12-28T22:40:00+09:00",
-   "id": "f:65d4db7f36b01976",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "ノンフィクション作家の広瀬隆さんが死去",
-   "url": "https://kumanichi.com/articles/2073913",
-   "source": "共同通信",
-   "category": "top",
-   "publishedAt": "2026-12-28T22:30:00+09:00",
-   "id": "f:80852c990fab5203",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "米民主党シューマー氏「大統領職は気まぐれで戦争する許可証ではない」",
-   "url": "https://fx.minkabu.jp/news/388240",
-   "source": "みんかぶ",
-   "category": "top",
-   "publishedAt": "2026-12-28T22:25:00+09:00",
-   "id": "f:2c491cdaaa361243",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "米ビットコインETFが取引再開、クリスマス週の純流入は760万ドル",
-   "url": "https://www.altcoinbuzz.io/bitcoin-etf-trading-resumes-after-a-7-6m-christmas-week",
-   "source": "Altcoin Buzz",
-   "category": "crypto",
-   "publishedAt": "2026-12-28T22:08:00+09:00",
-   "id": "f:a1dc36c96559f0f8",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "米海軍の潜水艦建造が遅れ、バージニア級は目標の半分とGAO",
-   "url": "https://defence-industry.eu/u-s-navy-falls-behind-on-submarines-virginia-at-half-target-rate-columbia-at-least-18-months-late-gao-says/",
-   "source": "Defence Industry Europe",
-   "category": "defense",
-   "publishedAt": "2026-12-28T22:00:00+09:00",
-   "id": "f:5969462018b98090",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "SKハイニックスとサムスンの中国工場向け米装置の許可、12月31日に期限",
-   "url": "https://chipdispatch.com/articles/sk-hynix-sells-off-2-9-as-china-tool-waivers-hit-deadline",
-   "source": "Chip Dispatch",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-28T21:54:00+09:00",
-   "id": "f:6d392ec8d75f3798",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "中国・徐圩の原子力と化学の複合拠点、2号機が着工",
-   "url": "https://interestingengineering.com/energy/worlds-first-hybrid-nuclear-plant-advances",
-   "source": "Interesting Engineering",
-   "category": "nuclear",
-   "publishedAt": "2026-12-28T21:41:00+09:00",
-   "id": "f:d15af89984e5efef",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "韓国ハンファシステム、対ドローンレーザー兵器を追加受注",
-   "url": "https://defence-industry.eu/hanwha-systems-wins-124-million-follow-on-contract-for-cheongwang-laser-air-defence-weapon",
-   "source": "Defence Industry Europe",
-   "category": "defense",
-   "publishedAt": "2026-12-28T20:36:00+09:00",
-   "id": "f:5178b1d4be93fd39",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "ロスアトム、トルコ初のアックユ原発で起動作業を開始",
-   "url": "https://cyprus-mail.com/2026/12/28/russias-rosatom-begins-start-up-of-turkeys-akkuyu-nuclear-plant",
-   "source": "Reuters",
-   "category": "nuclear",
-   "publishedAt": "2026-12-28T20:15:00+09:00",
-   "id": "f:ad4311bd62e3897a",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "ウクライナのF-16再投入、エンジン部品の確保が壁に",
-   "url": "https://grandfleet.info/war-situation-in-ukraine/what-is-needed-to-send-f-16s-to-ukraine-hard-to-obtain-engine-parts/",
-   "source": "航空万能論",
-   "category": "defense",
-   "publishedAt": "2026-12-28T20:00:00+09:00",
-   "id": "f:4f3743ecbd1f29ea",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "六ヶ所再処理工場の新しい工程、日本原燃が年内公表を断念",
-   "url": "https://news.web.nhk/newsweb/na/nd-20261228de99013",
-   "source": "NHK",
-   "category": "nuclear",
-   "publishedAt": "2026-12-28T17:54:00+09:00",
-   "id": "f:728e0b200bed3ac2",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "米の半導体輸出規制法、日本の装置メーカーは売上の約3分の1が中国",
-   "url": "https://coki.jp/article/column/105035",
-   "source": "coki",
-   "category": "semiconductor",
-   "publishedAt": "2026-12-28T16:16:00+09:00",
-   "id": "f:d6ef450bf0152bde",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "中国移動の北京AI計算センター、国産GPUで初月からフル稼働",
-   "url": "https://pandaily.com/china-mobile-beijing-computing-center-moore-threads-mtt-s5000-first-month-full-load",
-   "source": "Pandaily",
-   "category": "ai",
-   "publishedAt": "2026-12-28T12:00:00+09:00",
-   "id": "f:5ee72ff5c3af41d6",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "中国、AI法案を全人代常務委に初提出、段階的な監督を盛り込む",
-   "url": "https://finance.yahoo.com/news/china-submits-draft-ai-bill-022846591.html",
-   "source": "Reuters",
-   "category": "ai",
-   "publishedAt": "2026-12-28T11:28:00+09:00",
-   "id": "f:429b4c45c9d4ccda",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "ChatGPTの音声生成、効果音やBGMもプロンプトで作れるように",
-   "url": "https://www.gizmodo.jp/article/chatgpt_sound_generation/",
-   "source": "ギズモード・ジャパン",
-   "category": "ai",
-   "publishedAt": "2026-12-28T10:30:00+09:00",
-   "id": "f:5ca46b686cb6f560",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "日銀12月会合の主な意見、利上げ見送れば円安リスクと物価上振れを懸念",
-   "url": "https://jiji.com/jc/article?g=eco&k=2026122800275",
-   "source": "時事通信",
-   "category": "policy",
-   "publishedAt": "2026-12-28T09:00:00+09:00",
-   "id": "f:e74ce25e0fac5cf1",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
-  },
-  {
-   "title": "AI大手3社の2026年のモデル発表を振り返る",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
-   "source": "ITmedia",
-   "category": "ai",
-   "publishedAt": "2026-12-28T07:00:00+09:00",
-   "id": "f:3e4ca081ab22b78a",
-   "collectedAt": "2026-12-29T08:29:46+09:00"
   }
  ]
 }
